@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tüm kurslar · AYBÜ Sürekli Eğitim Merkezi · Öneri taslağı</title>
+<meta name="description" content="AYBÜ Sürekli Eğitim Merkezi Çocuk Üniversitesi ve Bilişim Akademisi kurs grupları ve kursları.">
+<meta name="theme-color" content="#06283a">
+<link rel="icon" href="img/aybu-logo.png" type="image/png">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css?v=20261213g">
+<link rel="stylesheet" href="alt-sayfa.css?v=20261213g">
+<link rel="stylesheet" href="egitimler.css?v=20261213k">
+<link rel="stylesheet" href="aybu.css?v=1">
+</head>
+<body class="alt-sayfa">
+
+<div class="taslak-serit">AYBÜ Sürekli Eğitim Merkezine sunulmak üzere hazırlanmış öneri taslağıdır.</div>
+
+<header class="ust dolu as-ust">
+  <a class="amblem" href="index.html" aria-label="Ana sayfaya dön">
+    <span class="amblem-logo"><img src="img/aybu-logo.png" alt="" width="99" height="99"></span>
+    <span class="amblem-yazi"><b>Sürekli Eğitim Merkezi</b><small>Ankara Yıldırım Beyazıt Üniversitesi</small></span>
+  </a>
+  <nav class="menu" aria-label="Sayfalar">
+    <a href="cocuk-universitesi.html">Çocuk Üniversitesi</a>
+    <a href="bilisim-akademisi.html">Bilişim Akademisi</a>
+    <a href="egitimler.html" aria-current="page">Tüm kurslar</a>
+    <a href="index.html#sertifika">Sertifika</a>
+    <a href="index.html#sss">Sorular</a>
+  </nav>
+  <a class="dugme dugme-kucuk" href="basvuru.html">Başvur</a>
+</header>
+
+<main>
+<section class="eh-acilis">
+  <div class="kap">
+    <p class="ust-etiket">Tüm kurslar</p>
+    <h1>Bir grup seç,<br>kursları sırayla al.</h1>
+    <p class="eh-giris">Kurslar 17 grupta toplanır. Bir grubu açınca kursları hangi sırayla alacağını, bir kursa tıklayınca önkoşullarını ve hangi kursların önünü açtığını görürsün.</p>
+    <dl class="eh-sayilar" id="ehSayilar"></dl>
+    <label class="eh-ara">
+      <span class="gizli-metin">Kurs ara</span>
+      <input id="kursAra" type="search" placeholder="Kurs ara: Python, Blender, Arduino…" autocomplete="off">
+      <ul id="araSonuc" class="eh-ara-sonuc" hidden></ul>
+    </label>
+  </div>
+</section>
+
+<!-- Kurs grupları -->
+<section id="kurs-gruplari" class="eh-kg">
+  <div class="kap">
+    <div class="eh-kg-ust">
+      <div>
+        <p class="ust-etiket koyu">Kurs grupları</p>
+        <h2 class="bolum-baslik">17 grup, sıralı kurslar</h2>
+        <p class="eh-kg-giris">Bir grubu aç, kursları hangi sırayla alacağını gör. Bir kursa tıklayınca önkoşullarını, açtığı kursları ve yer aldığı diğer grupları görürsün.</p>
+      </div>
+      <button type="button" class="gp-hepsi" id="kgTum">Tümünü aç</button>
+    </div>
+    <div class="kg-izgara" id="kgIzgara"></div>
+  </div>
+</section>
+
+<!-- Eğitim grupları -->
+<section id="harita" class="eh-harita" hidden>
+  <div class="kap">
+    <div class="eh-grup-sec" id="grupSec" role="tablist" aria-label="Eğitim grupları"></div>
+    <div id="grupPanel" class="eh-grup-panel" role="tabpanel"></div>
+  </div>
+</section>
+
+<!-- Gelişimsel kur sistemi -->
+<section id="kur" class="eh-kur" hidden>
+  <div class="kap">
+    <p class="ust-etiket koyu">Gelişimsel kur sistemi</p>
+    <h2 class="bolum-baslik">Üç kurda meslek rotaları</h2>
+    <p class="bolum-giris">Rotalar zorluklarına göre üç kura ayrılır. Bir kurun rotasını tamamlayan, bir üst kurdaki rotalara hazır hâle gelir. Bir rotaya tıkla, haritada açılsın.</p>
+    <div class="eh-kur-izgara" id="kurIzgara"></div>
+  </div>
+</section>
+
+<!-- Rozetler -->
+<section id="rozet" class="eh-rozet" hidden>
+  <div class="kap">
+    <p class="ust-etiket">Rozet sistemi</p>
+    <h2 class="bolum-baslik">Seyyahtan Bilgeye<br>altı basamak</h2>
+    <p class="bolum-giris acik">Her kurs belli rozet basamaklarını kapsar. Haritadaki renkli çubuk, kursun hangi basamaklarda olduğunu gösterir.</p>
+    <ol class="eh-rozet-liste" id="rozetListe"></ol>
+  </div>
+</section>
+
+<!-- Örnek ders ekranı -->
+<section id="ders" class="eh-ders" hidden>
+  <div class="kap">
+    <div class="bolum-ust">
+      <div>
+        <p class="ust-etiket koyu">Kodlama arayüzü</p>
+        <h2 class="bolum-baslik">Ders ekranı<br>böyle çalışır.</h2>
+      </div>
+      <p class="bolum-giris">Konu anlatımı, görev, meydan okuma ve bölüm projesi. Kodunu yaz, çalıştır, testten geçir, puanını topla. Aşağıdaki görevi şimdi deneyebilirsin.</p>
+    </div>
+
+    <div class="kd" id="kodDers">
+      <div class="kd-ust">
+        <div class="kd-ad"><b>Python</b><span>Ders 1 · Değişkenler</span></div>
+        <ol class="kd-adim" aria-label="Ders adımları">
+          <li class="bitti" title="Konu anlatımı"></li><li class="bitti" title="Konu anlatımı"></li><li class="bitti" title="Görev 1"></li><li class="bitti" title="Görev 2"></li><li class="bitti" title="Görev 3"></li><li class="bitti" title="Görev 4"></li><li class="simdi" title="Görev 5"></li><li title="Meydan okuma"></li><li title="Meydan okuma"></li><li title="Görev 6"></li><li title="Görev 7"></li><li class="proje" title="Bölüm projesi"></li>
+        </ol>
+        <div class="kd-xp">
+          <div><span>Ders XP</span><b id="dersXp">150</b><i><em id="dersXpCubuk" style="width:50%"></em></i></div>
+          <div><span>Toplam XP</span><b id="topXp">750</b><i><em id="topXpCubuk" style="width:62%"></em></i></div>
+        </div>
+      </div>
+      <div class="kd-govde">
+        <div class="kd-sol">
+          <h3>Görev 5</h3>
+          <div class="kd-gorev">
+            <p><b>"Ankarada kod yazıyorum"</b> ifadesini <b>cumle</b> değişkenine atayın.</p>
+            <p><b>cumle</b> değişkenini <b>ekrana yazdırın</b>.</p>
+          </div>
+          <button class="kd-ipucu" type="button" data-ipucu="0"><span>İpucu 1</span><b>−15 XP</b></button>
+          <p class="kd-ipucu-metin" hidden>Değişkene metin atarken eşittir işareti kullanılır: <code>cumle = "…"</code></p>
+          <button class="kd-ipucu" type="button" data-ipucu="1"><span>İpucu 2</span><b>−30 XP</b></button>
+          <p class="kd-ipucu-metin" hidden>Ekrana yazdırmak için <code>print(cumle)</code> yazın.</p>
+        </div>
+        <div class="kd-sag">
+          <div class="kd-baslik"><h3>Kodla</h3><span class="kd-odul">XP 100</span></div>
+          <label class="gizli-metin" for="kodAlan">Kod</label>
+          <textarea id="kodAlan" class="kd-kod" spellcheck="false" autocapitalize="off">cumle = ""
+print()</textarea>
+          <div class="kd-dugmeler">
+            <button type="button" id="kdCalistir">Çalıştır</button>
+            <button type="button" id="kdTest">Test</button>
+            <button type="button" id="kdGonder" class="ana">Gönder</button>
+          </div>
+          <h4>Çıktı</h4>
+          <pre class="kd-cikti" id="kdCikti" aria-live="polite"></pre>
+          <h4>Test</h4>
+          <ul class="kd-test" id="kdTestSonuc"><li>Test 1 ……… bekliyor</li><li>Test 2 ……… bekliyor</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<aside class="kurs-cekmece" id="cekmece" aria-hidden="true">
+  <div class="kc-kutu" role="dialog" aria-modal="true" aria-labelledby="kcAd">
+    <button class="kc-kapat" type="button" id="kcKapat" aria-label="Kapat">×</button>
+    <div id="kcIcerik"></div>
+  </div>
+</aside>
+
+<footer class="alt">
+  <img class="alt-logo" src="img/aybu-logo.png" alt="Ankara Yıldırım Beyazıt Üniversitesi logosu" width="99" height="99" loading="lazy">
+  <p>Ankara Yıldırım Beyazıt Üniversitesi · Sürekli Eğitim Merkezi</p>
+  <p class="not">Öneri taslağıdır. Ders sayıları mevcut kurslara aittir.</p>
+</footer>
+
+<script src="egitim-veri.js?v=20261213g"></script>
+<script src="kurs-icerik.js?v=20261213k"></script>
+<script src="egitimler.js?v=20261213k"></script>
+<script src="menu.js?v=20261213g"></script>
+</body>
+</html>

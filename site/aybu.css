@@ -1,0 +1,150 @@
+/* AYBÜ SEM portalına özel bölümler. stil.css'ten sonra yüklenir.
+   Kimlik: AYBÜ turkuazı + koyu petrol; iki akademi = iki kapı (logodaki kemer biçimi görsel çerçevelerde). */
+:root{
+  --turkuaz:#22b8c9;
+  --kehribar:#f6b93b;
+  --sis:#eef5f6;
+  --murekkep:#0f2e38;
+  --soluk:#527079;
+  --bulut:#c4dfe4;
+}
+body.a-cocuk{--turuncu:var(--kehribar)}
+body.a-cocuk .ust-etiket.koyu{color:#9a6a00}
+body.a-cocuk .dugme:hover{box-shadow:0 10px 24px rgba(246,185,59,.35)}
+body.a-cocuk .adim-no{box-shadow:0 4px 12px rgba(246,185,59,.4)}
+
+.amblem-logo{border-radius:50%;padding:2px}
+.amblem-yazi{line-height:1.15;font-size:.98rem}
+.amblem-yazi small{display:block;font:500 .74rem var(--gov);opacity:.8;letter-spacing:.02em}
+.alt-logo{border-radius:50%;padding:3px}
+.ust .giris{font-weight:600;text-decoration:none;opacity:.85;white-space:nowrap}
+.ust .giris:hover{opacity:1}
+
+/* Açılış */
+.pa{position:relative;background:var(--gece);color:#fff;padding:clamp(150px,20vh,210px) 0 0;overflow-x:clip}
+.pa::before{content:"";position:absolute;right:-12vw;top:-30vw;width:78vw;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(34,184,201,.22),rgba(34,184,201,0) 70%);pointer-events:none}
+/* İç içe üç kemer: logodaki üç kapı */
+.pa-kemer{position:absolute;right:clamp(-40px,4vw,90px);top:110px;width:min(38vw,470px);aspect-ratio:3/4;pointer-events:none;opacity:.5}
+.pa-kemer i{position:absolute;inset:0;border:2px solid rgba(34,184,201,.55);border-bottom:0;border-radius:999px 999px 0 0}
+.pa-kemer i:nth-child(2){inset:13% 13% 0}
+.pa-kemer i:nth-child(3){inset:26% 26% 0;border-color:rgba(34,184,201,.9)}
+.pa-metin{position:relative;max-width:820px}
+.pa h1{font:800 clamp(2.7rem,6.2vw,5.4rem)/.98 var(--bas);letter-spacing:-.03em;margin-bottom:26px;text-wrap:balance}
+.pa h1 em{font-style:normal;color:var(--turkuaz)}
+.pa-alt{font-size:1.18rem;color:var(--bulut);max-width:56ch}
+.pa .sayilar{max-width:640px}
+
+/* İki kapı */
+.kapilar{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:26px;z-index:2;margin-top:64px;margin-bottom:-110px}
+.kapi{--v:var(--turkuaz);position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:26px;align-items:end;background:#fff;color:var(--murekkep);
+  text-decoration:none;border-radius:28px;padding:26px 28px 28px 26px;box-shadow:0 30px 70px rgba(3,24,32,.35);transition:transform .3s,box-shadow .3s}
+.kapi.cocuk{--v:var(--kehribar)}
+.kapi:hover{transform:translateY(-8px);box-shadow:0 40px 90px rgba(3,24,32,.45)}
+.kapi-gorsel{aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--derin);box-shadow:0 0 0 5px #fff,0 0 0 8px var(--v)}
+.kapi-gorsel img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.kapi:hover .kapi-gorsel img{transform:scale(1.06)}
+.kapi-kitle{display:inline-block;font:700 .78rem var(--gov);letter-spacing:.1em;text-transform:uppercase;color:var(--gece);background:color-mix(in srgb,var(--v) 28%,#fff);padding:5px 12px;border-radius:999px;margin-bottom:14px}
+.kapi h2{font:800 clamp(1.7rem,2.8vw,2.5rem)/1.02 var(--bas);letter-spacing:-.02em;color:var(--gece);margin-bottom:10px}
+.kapi p{color:var(--soluk);font-size:1.02rem}
+.kapi dl{display:flex;gap:22px;margin:18px 0 20px;padding-top:16px;border-top:1px solid #dde8ea}
+.kapi dt{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk)}
+.kapi dd{font:800 1.5rem/1.1 var(--bas);color:var(--gece)}
+.kapi-git{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--gece)}
+.kapi-git::after{content:"";width:34px;height:34px;border-radius:50%;background:var(--v) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2306283a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/18px no-repeat;transition:transform .3s}
+.kapi:hover .kapi-git::after{transform:translateX(6px)}
+
+/* Kurs grupları (ana sayfa) */
+.pg{padding:220px 0 110px;background:var(--sis)}
+.pg-blok{margin-top:70px}
+.pg-blok:first-of-type{margin-top:56px}
+.pg-bas{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 30px;padding-bottom:18px;border-bottom:2px solid var(--gece)}
+.pg-bas h3{font:800 clamp(1.6rem,2.6vw,2.2rem)/1.05 var(--bas);color:var(--gece);letter-spacing:-.02em}
+.pg-bas h3 small{display:block;font:600 .95rem var(--gov);color:var(--soluk);letter-spacing:0;margin-top:6px}
+.gk-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:24px}
+.gk{display:flex;flex-direction:column;gap:8px;background:#fff;border-radius:20px;padding:14px 14px 18px;text-decoration:none;color:var(--murekkep);
+  box-shadow:0 8px 26px rgba(6,40,58,.06);transition:transform .25s,box-shadow .25s}
+.gk:hover{transform:translateY(-5px);box-shadow:0 22px 46px rgba(6,40,58,.14)}
+.gk-seri{display:flex;height:74px;gap:4px;border-radius:12px;overflow:hidden;margin-bottom:6px;background:var(--sis)}
+.gk-seri img{flex:1;min-width:0;height:100%;object-fit:cover}
+.gk b{font:800 1.2rem/1.15 var(--bas);color:var(--gece);padding:0 4px}
+.gk-ozet{color:var(--soluk);font-size:.95rem;padding:0 4px;flex:1}
+.gk-alt{display:flex;gap:8px;padding:6px 4px 0}
+.gk-alt i{font-style:normal;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--sis);color:var(--gece)}
+.pg-blok.cocuk .gk-alt i:first-child{background:#fdf0cf}
+.pg-blok.bilisim .gk-alt i:first-child{background:#d5f2f5}
+
+/* Nasıl işler: yol-liste'yi açık zeminde de kullan */
+.nasil{padding:120px 0;background:var(--gece);color:#fff}
+.nasil .bolum-baslik{color:#fff}
+.nasil .yol-liste{grid-template-columns:repeat(4,1fr)}
+
+/* Akademi sayfası açılışı */
+.ak{position:relative;background:linear-gradient(165deg,var(--gece),var(--derin));color:#fff;padding:170px 0 90px;overflow:hidden}
+.ak-izgara{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.ak h1{font:800 clamp(2.6rem,5.6vw,4.8rem)/.98 var(--bas);letter-spacing:-.03em;margin-bottom:22px}
+.ak h1 em{font-style:normal;color:var(--turuncu)}
+.ak-alt{font-size:1.15rem;color:var(--bulut);max-width:52ch;margin-bottom:30px}
+.ak-gorsel{justify-self:end;width:min(100%,400px);aspect-ratio:3/4;border-radius:999px 999px 22px 22px;overflow:hidden;box-shadow:0 0 0 6px var(--gece),0 0 0 9px var(--turuncu),0 40px 80px rgba(0,0,0,.45)}
+.ak-gorsel img{width:100%;height:100%;object-fit:cover}
+.ak-diger{display:inline-block;margin-top:26px;color:var(--bulut);font-size:.95rem}
+.ak-diger a{color:#fff;font-weight:700}
+
+.uc{padding:110px 0;background:#fff}
+.uc .belediye-izgara{margin-top:40px}
+
+@media (max-width:980px){
+  .kapilar{grid-template-columns:1fr}
+  .nasil .yol-liste{grid-template-columns:repeat(2,1fr)}
+  .ak-izgara{grid-template-columns:1fr}
+  .ak-gorsel{justify-self:start;width:min(70%,300px)}
+  .pa-kemer{opacity:.25}
+}
+@media (max-width:820px){
+  .ust .giris{display:none}
+  .pa{padding-top:130px}
+  .kapi{grid-template-columns:110px 1fr;gap:16px;padding:18px;align-items:start}
+  .kapi dl{gap:16px;margin:12px 0 14px;padding-top:12px}
+  .kapi dd{font-size:1.2rem}
+  .pg{padding-top:160px}
+  .nasil{padding:80px 0}
+  .nasil .yol-liste{grid-template-columns:1fr}
+  .ak{padding:130px 0 60px}
+  .uc{padding:80px 0}
+}
+
+/* Sıralı kurs yolu (akademi sayfaları) */
+.menu a{white-space:nowrap}
+.kurs-sira{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:18px;overflow-x:auto;overflow-y:hidden;padding:30px 8px 12px;scroll-snap-type:x mandatory}
+@media (max-width:820px){.kurs-sira{grid-auto-columns:170px}.pg{padding-top:180px}}
+@media (max-width:820px){
+  .amblem-yazi small{display:none}
+  .ust:not(.dolu),.as-ust,.as-ust.dolu{top:44px}
+}
+
+/* Öne çıkan eğitim (Drone) */
+.one-rozet{display:inline-block;font:700 .7rem/1 var(--govde,inherit);font-style:normal;letter-spacing:.08em;text-transform:uppercase;background:var(--kehribar,#f5a623);color:#06283a;padding:6px 10px;border-radius:999px;vertical-align:middle}
+.one-cikan{display:grid;grid-template-columns:1.15fr 1fr;background:var(--gece);color:#fff;border-radius:28px;overflow:hidden;text-decoration:none;margin-bottom:96px;box-shadow:0 30px 70px rgba(6,40,58,.22);transition:transform .25s}
+.one-cikan:hover{transform:translateY(-4px)}
+.one-gorsel{position:relative;min-height:380px}
+.one-gorsel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.one-yazi{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:44px 44px 40px}
+.one-yazi h2{font:800 clamp(2rem,3.4vw,3rem)/1.02 var(--bas);letter-spacing:-.03em;margin:0}
+.one-yazi p{color:rgba(255,255,255,.82);font-size:1.05rem;line-height:1.55;margin:0}
+.one-adim{list-style:none;counter-reset:oa;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0;margin:6px 0 0;width:100%}
+.one-adim li{counter-increment:oa;display:flex;flex-direction:column;gap:8px;font-size:.9rem;line-height:1.25}
+.one-adim img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px}
+.one-adim b::before{content:counter(oa) ". ";color:var(--turuncu)}
+.one-alt{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:auto;padding-top:10px;width:100%}
+.one-alt i{font-style:normal;font-size:.85rem;border:1px solid rgba(255,255,255,.3);padding:6px 12px;border-radius:999px}
+.one-alt .kapi-git{margin-left:auto;color:var(--turuncu);font-weight:700}
+.gk{position:relative}
+.gk.one{outline:2px solid var(--kehribar,#f5a623);outline-offset:-2px}
+.gk .one-rozet{position:absolute;top:22px;left:22px;z-index:1}
+.alan-dugme.one{border-color:var(--kehribar,#f5a623)}
+.alan-dugme .one-rozet{font-size:.6rem;padding:4px 7px;margin-left:4px}
+@media (max-width:900px){.one-cikan{grid-template-columns:1fr;margin-bottom:64px}.one-gorsel{min-height:220px}.one-yazi{padding:28px 22px}}
+/* Tek kurslu grupta kapak kesilmeden, tam görünür */
+.gk-seri.tek{height:auto;aspect-ratio:16/9}
+/* Az kurslu grupta kapaklar dev boyuta büyümesin */
+@media (min-width:821px){.kurs-sira{grid-auto-columns:minmax(150px,300px);justify-content:start}}

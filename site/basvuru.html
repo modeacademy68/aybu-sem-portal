@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Başvuru · AYBÜ Sürekli Eğitim Merkezi · Öneri taslağı</title>
+<meta name="description" content="AYBÜ Sürekli Eğitim Merkezi Çocuk Üniversitesi ve Bilişim Akademisi başvuru formu (örnek).">
+<meta name="theme-color" content="#06283a">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/aybu-logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css?v=1">
+<link rel="stylesheet" href="alt-sayfa.css?v=1">
+<link rel="stylesheet" href="aybu.css?v=1">
+<style>
+.bv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.bv-form{background:#fff;color:var(--murekkep);border-radius:24px;padding:30px;display:grid;gap:16px;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.bv-form label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+.bv-form input,.bv-form select,.bv-form textarea{width:100%;min-width:0;font:500 1rem var(--gov);padding:12px 14px;border:1.5px solid #cfe0e4;border-radius:10px;background:#fff;color:inherit}
+.bv-form textarea{resize:vertical}
+.bv-form input:focus,.bv-form select:focus,.bv-form textarea:focus{outline:none;border-color:var(--turuncu)}
+.bv-iki{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bv-form .not{font-size:.85rem;color:var(--soluk)}
+.bv-form button{font:700 1.05rem var(--gov);border:0;border-radius:12px;padding:15px;background:var(--turuncu);color:var(--gece);cursor:pointer}
+.bv-sec{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:0}
+.bv-sec legend{font-weight:600;font-size:.95rem;margin-bottom:6px}
+.bv-sec label{display:block;position:relative;border:1.5px solid #cfe0e4;border-radius:12px;padding:12px 14px;cursor:pointer}
+.bv-sec input{position:absolute;opacity:0;width:auto}
+.bv-sec b{display:block;font:800 1.05rem var(--bas);color:var(--gece)}
+.bv-sec span{font-size:.82rem;font-weight:500;color:var(--soluk)}
+.bv-sec label:has(input:checked){border-color:var(--gece);background:var(--sis);box-shadow:inset 0 -4px 0 var(--turuncu)}
+.bv-sec label:has(input:focus-visible){outline:3px solid var(--turuncu);outline-offset:2px}
+.bv-tamam{text-align:center;padding:30px 10px}
+.bv-tamam b{display:block;font:800 1.6rem var(--bas);margin-bottom:8px}
+.bv-adim{list-style:none;display:grid;gap:14px;margin-top:30px}
+.bv-adim li{display:flex;gap:14px;align-items:flex-start}
+.bv-adim i{font-style:normal;flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--turuncu);color:var(--gece);font:800 1rem var(--bas)}
+.bv-adim span{color:var(--bulut)}
+.bv-adim b{color:#fff;display:block}
+.bv-onay{display:flex!important;flex-direction:row!important;gap:10px;align-items:flex-start;font-weight:500!important;font-size:.92rem}
+.bv-onay input{width:20px!important;height:20px;flex:none;margin-top:2px;accent-color:#22b8c9}
+@media (max-width:820px){.bv{grid-template-columns:minmax(0,1fr)}.bv-iki{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="alt-sayfa">
+
+<div class="taslak-serit">AYBÜ Sürekli Eğitim Merkezine sunulmak üzere hazırlanmış öneri taslağıdır. Form örnektir, bilgi göndermez.</div>
+
+<header class="ust dolu as-ust">
+  <a class="amblem" href="index.html" aria-label="Ana sayfaya dön">
+    <span class="amblem-logo"><img src="img/aybu-logo.png" alt="" width="99" height="99"></span>
+    <span class="amblem-yazi"><b>Sürekli Eğitim Merkezi</b><small>Ankara Yıldırım Beyazıt Üniversitesi</small></span>
+  </a>
+  <nav class="menu" aria-label="Sayfalar">
+    <a href="cocuk-universitesi.html">Çocuk Üniversitesi</a>
+    <a href="bilisim-akademisi.html">Bilişim Akademisi</a>
+    <a href="egitimler.html">Tüm kurslar</a>
+    <a href="index.html#sertifika">Sertifika</a>
+    <a href="index.html#sss">Sorular</a>
+  </nav>
+</header>
+
+<main>
+<section class="as-acilis">
+  <div class="kap bv">
+    <div>
+      <p class="ust-etiket">Başvuru</p>
+      <h1>Akademini seç, grubuna katıl.</h1>
+      <p class="as-giris">Çocuk Üniversitesi ve Bilişim Akademisi için tek form. Ücret ve dönem takvimi Sürekli Eğitim Merkezi tarafından duyurulur.</p>
+      <ol class="bv-adim">
+        <li><i>1</i><div><b>Başvur</b><span>18 yaşından küçükler için formu veli doldurur.</span></div></li>
+        <li><i>2</i><div><b>Yerleş</b><span>Seviyene uygun kurstan başlarsın.</span></div></li>
+        <li><i>3</i><div><b>İlerle</b><span>Gruptaki kurslar sırayla açılır; her kursun sonunda sertifika.</span></div></li>
+      </ol>
+    </div>
+    <form class="bv-form" id="bvForm" novalidate>
+      <fieldset class="bv-sec">
+        <legend>Akademi</legend>
+        <label><input type="radio" name="akademi" value="cocuk" required><b>Çocuk Üniversitesi</b><span>10–15 yaş</span></label>
+        <label><input type="radio" name="akademi" value="bilisim"><b>Bilişim Akademisi</b><span>Lise, üniversite ve yetişkin</span></label>
+      </fieldset>
+      <label>İlgilenilen kurs grubu
+        <select name="grup" id="bvGrup" required><option value="">Önce akademi seçin</option></select>
+      </label>
+      <div class="bv-iki">
+        <label>Katılımcının adı soyadı<input name="ad" required autocomplete="name"></label>
+        <label>Yaş<input name="yas" type="number" min="10" max="99" required></label>
+      </div>
+      <div class="bv-iki" id="bvVeli">
+        <label>Veli adı soyadı<input name="veli"></label>
+        <label>Veli telefonu<input name="veliTel" type="tel" placeholder="05xx xxx xx xx"></label>
+      </div>
+      <div class="bv-iki">
+        <label>E-posta<input name="eposta" type="email" required autocomplete="email"></label>
+        <label>Telefon<input name="tel" type="tel" placeholder="05xx xxx xx xx"></label>
+      </div>
+      <label>Eklemek istediğiniz not (isteğe bağlı)<textarea name="not" rows="2"></textarea></label>
+      <label class="bv-onay"><input type="checkbox" name="onay" required><span>Bilgilerin yalnızca kayıt işlemleri için kullanılacağını biliyorum; 18 yaşından küçük katılımcı için velisi olarak onaylıyorum.</span></label>
+      <p class="not">Bu sayfa öneri taslağıdır; form hiçbir yere bilgi göndermez.</p>
+      <button type="submit">Başvuruyu gönder</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="alt">
+  <img class="alt-logo" src="img/aybu-logo.png" alt="Ankara Yıldırım Beyazıt Üniversitesi logosu" width="99" height="99" loading="lazy">
+  <p>Ankara Yıldırım Beyazıt Üniversitesi · Sürekli Eğitim Merkezi</p>
+</footer>
+
+<script src="ayar.js?v=1"></script>
+<script src="egitim-veri.js?v=1"></script>
+<script>
+(() => {
+  const P = window.PORTAL, KG = window.EGITIM.kursGruplari;
+  const f = document.getElementById('bvForm'), sec = document.getElementById('bvGrup'), veli = document.getElementById('bvVeli');
+  const q = new URLSearchParams(location.search);
+  function doldur(a, secili) {
+    sec.innerHTML = '<option value="">Seçiniz</option>' + P.akademiler[a].gruplar.map((id) => {
+      const g = KG.find((x) => x.id === id);
+      return `<option value="${id}"${id === secili ? ' selected' : ''}>${g.ad} (${g.k.length} kurs)</option>`;
+    }).join('');
+  }
+  function veliDurum() {
+    const yas = Number(f.yas.value);
+    const gerek = f.akademi.value === 'cocuk' || (yas && yas < 18);
+    veli.hidden = !gerek && !!f.akademi.value && !!yas;
+    f.veli.required = f.veliTel.required = gerek;
+  }
+  f.addEventListener('change', (e) => { if (e.target.name === 'akademi') doldur(e.target.value); veliDurum(); });
+  f.yas.addEventListener('input', veliDurum);
+  const a = q.get('akademi');
+  if (P.akademiler[a]) { f.akademi.value = a; doldur(a, q.get('grup')); veliDurum(); }
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!f.checkValidity()) { f.reportValidity(); return; }
+    f.innerHTML = '<div class="bv-tamam"><b>Teşekkürler!</b><p>Bu bir örnek formdur; gerçek sistemde başvurunuz Sürekli Eğitim Merkezine iletilir ve size dönüş yapılır.</p><p style="margin-top:16px"><a class="bag" href="index.html">Ana sayfaya dön</a></p></div>';
+  });
+})();
+</script>
+<script src="menu.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:900px;overflow:hidden;font-family:Poppins,'Segoe UI',sans-serif;color:#fff;
+ background:radial-gradient(900px 600px at 78% 45%,#1b3f8f 0,transparent 70%),linear-gradient(135deg,#0c2257,#081434 70%)}
+.sol{position:absolute;left:78px;top:176px;width:560px}
+.et{display:inline-block;background:#19c3b1;color:#04263a;font-weight:700;font-size:26px;letter-spacing:.04em;padding:12px 26px;border-radius:999px}
+h1{font-weight:800;font-size:92px;line-height:1.1;margin-top:30px;letter-spacing:-.01em}
+h1 b{color:#ffd21f;display:block}
+.alt{font-weight:500;font-size:35px;line-height:1.35;color:#dbe6ff;margin-top:26px}
+.cip{display:flex;flex-wrap:wrap;gap:16px;margin-top:38px}
+.cip span{font-weight:700;font-size:28px;padding:12px 26px;border-radius:999px;color:#fff}
+.c1{background:#ff3e8e}.c2{background:#22c55e}.c3{background:#2f7cf6}
+.logo{position:absolute;right:54px;top:44px;width:92px;height:92px;background:#fff;border-radius:16px;color:#0c2257;font-weight:800;font-size:31px;line-height:1.05;display:grid;place-items:center;text-align:center;letter-spacing:.1em;padding-left:.1em}
+.pen{position:absolute;left:668px;top:236px;width:880px;height:548px;background:#f6f8fc;border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.45),0 0 0 6px rgba(255,255,255,.12);overflow:hidden;color:#1d2a44}
+.ust{height:46px;background:#fff;border-bottom:1px solid #dfe5f0;display:flex;align-items:center;gap:10px;padding:0 16px;font-size:14px;font-weight:600}
+.ust i{font-style:normal;border-radius:8px;padding:5px 12px;font-size:13px}
+.ust .ad{font-weight:800;font-size:16px}.ust .a{background:#eef2f9;flex:0 0 220px}
+.ust .t{background:#ff9f1a;color:#fff}.ust .g{background:#eef2f9}.ust .y{background:#ffd21f;margin-left:auto}.ust .k{background:#ef4444;color:#fff}.ust .m{background:#7dd3c8;color:#fff}
+.govde{display:grid;grid-template-columns:420px 170px 1fr;height:502px}
+.dev{background:#fff;border-right:1px solid #dfe5f0;padding:16px;display:flex;flex-direction:column;gap:10px}
+.gorev{background:#fff7e6;border:1px solid #ffd99a;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.4}
+.gorev b{display:block;font-size:14px;margin-bottom:3px}
+.gorev u{display:inline-block;text-decoration:none;background:#ff9f1a;color:#fff;font-weight:700;border-radius:6px;padding:3px 10px;margin-top:6px;font-size:12px}
+.tahta{flex:1;background:#fbf3e3;border:1px solid #e8dcc2;border-radius:10px;position:relative}
+.led{position:absolute;top:22px;width:44px;text-align:center;font-size:10px;font-weight:700;color:#6b7280}
+.led::before{content:"";display:block;width:26px;height:26px;border-radius:50%;margin:0 auto 5px;background:var(--r);box-shadow:0 0 0 4px #fff,0 0 0 5px #d1d5db,0 0 18px var(--r)}
+.uno{position:absolute;left:62px;right:62px;bottom:20px;height:178px;background:#0e7f8c;border-radius:12px;box-shadow:0 6px 0 #0a5f69}
+.uno::before{content:"";position:absolute;left:-16px;top:26px;width:54px;height:46px;background:#c7ccd4;border-radius:5px}
+.uno::after{content:"";position:absolute;left:-10px;bottom:20px;width:40px;height:44px;background:#22272e;border-radius:5px}
+.pin{position:absolute;left:86px;right:22px;height:13px;background:repeating-linear-gradient(90deg,#16181d 0 9px,#0e7f8c 9px 13px);border-radius:2px}
+.cip2{position:absolute;left:92px;top:62px;width:92px;height:62px;background:#1d2530;border-radius:6px;color:#9fb0c4;font-size:11px;font-weight:700;display:grid;place-items:center;letter-spacing:.1em}
+.unoy{position:absolute;right:20px;top:66px;color:#d9f5f8;font-weight:800;font-size:20px;letter-spacing:.06em;text-align:right;line-height:1.1}
+.unoy small{display:block;font-size:10px;font-weight:600;letter-spacing:.16em}
+.tel{position:absolute;inset:0}
+.kons{background:#f1f4f9;border-radius:8px;padding:8px 10px;font:500 11px/1.5 Consolas,monospace;color:#5b6577}
+.pal{background:#eef2f9;border-right:1px solid #dfe5f0;padding:14px 12px;display:flex;flex-direction:column;gap:10px}
+.pal h6{font-size:11px;font-weight:700;color:#6b7280;margin-top:4px}
+.b{display:inline-flex;align-items:center;gap:7px;height:30px;border-radius:7px;padding:0 10px;color:#fff;font-size:12px;font-weight:700;width:max-content;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.b em{font-style:normal;background:#fff;color:#1d2a44;border-radius:999px;padding:1px 8px;font-size:11px}
+.mv{background:#2f7cf6}.tu{background:#ff9f1a}.ye{background:#22b573}.mo{background:#7c5cf0}
+.alan{background:#fff;padding:18px;position:relative}
+.yig{display:flex;flex-direction:column;gap:3px;align-items:flex-start}
+.ic{margin-left:22px;display:flex;flex-direction:column;gap:3px;border-left:8px solid #ff9f1a;padding:3px 0 3px 8px;margin-top:-3px;margin-bottom:-3px}
+.kapa{height:16px;width:120px;background:#ff9f1a;border-radius:0 7px 7px 7px}
+.sapka{background:#ffc21a;color:#3b2a00;border-radius:16px 16px 7px 7px;height:34px}
+</style></head><body>
+<div class="logo">MO<br>DE</div>
+<div class="sol"><span class="et">ROBOTİK KODLAMA</span><h1>Arduino ile<b>Robotik Kodlama</b></h1>
+<p class="alt">Simülatörde göster-yap,<br>gerçek sette ödev</p>
+<div class="cip"><span class="c1">14 ders</span><span class="c2">18 ödev</span><span class="c3">Arduino UNO R4 WiFi</span></div></div>
+<div class="pen">
+ <div class="ust"><span class="ad">Devre Lab</span><i class="a">1.1 · İlk kod: yanıp sönen LED</i><i class="t">▶ Çalıştır</i><i class="g">■ Durdur</i><i class="y">İpucu</i><i class="k">Sıfırla</i><i class="m">Gönder</i></div>
+ <div class="govde">
+  <div class="dev">
+   <div class="gorev"><b>Görev: LED'i yakıp söndür</b>13 numaralı pine bağlı LED bir saniye yansın, bir saniye sönsün. Blokları sırayla diz ve çalıştır.<br><u>Adım 2 / 4</u></div>
+   <div class="tahta">
+    <span class="led" style="left:96px;--r:#ef4444">D13</span><span class="led" style="left:166px;--r:#22c55e">D12</span><span class="led" style="left:236px;--r:#f59e0b">D11</span>
+    <svg class="tel" viewBox="0 0 388 300"><g fill="none" stroke-width="3" stroke-linecap="round"><path d="M118 62V118" stroke="#ef4444"/><path d="M188 62V118" stroke="#22c55e"/><path d="M258 62V118" stroke="#f59e0b"/></g></svg>
+    <div class="uno"><div class="pin" style="top:10px"></div><div class="pin" style="bottom:10px;left:150px"></div><div class="cip2">ATMEGA</div><div class="unoy"><small>ARDUINO</small>UNO</div></div>
+   </div>
+   <div class="kons">&gt; D13 = YÜKSEK &nbsp; bekle 1000 ms<br>&gt; D13 = DÜŞÜK &nbsp; bekle 1000 ms</div>
+  </div>
+  <div class="pal"><h6>PİNLER</h6><span class="b mv">pin <em>13</em> yaz</span><span class="b mv">pin <em>A0</em> oku</span><h6>KONTROL</h6><span class="b tu">bekle <em>1</em> sn</span><span class="b tu">sürekli tekrarla</span><span class="b tu">eğer ise</span><h6>SENSÖR</h6><span class="b ye">mesafe (cm)</span><span class="b ye">ışık değeri</span><h6>MOTOR</h6><span class="b mo">servo <em>90</em>°</span></div>
+  <div class="alan"><div class="yig">
+   <span class="b sapka">Başlayınca</span>
+   <span class="b tu">sürekli tekrarla</span>
+   <div class="ic"><span class="b mv">pin <em>13</em> <em>YÜKSEK</em> yaz</span><span class="b tu">bekle <em>1</em> sn</span><span class="b mv">pin <em>13</em> <em>DÜŞÜK</em> yaz</span><span class="b tu">bekle <em>1</em> sn</span>
+    <span class="b tu">eğer <em>mesafe &lt; 20</em> ise</span>
+    <div class="ic"><span class="b mv">pin <em>12</em> <em>YÜKSEK</em> yaz</span><span class="b mo">servo <em>90</em>°</span></div><span class="kapa"></span>
+    <span class="b mv">pin <em>11</em> <em>DÜŞÜK</em> yaz</span></div>
+   <span class="kapa"></span></div></div>
+ </div>
+</div>
+</body></html>
