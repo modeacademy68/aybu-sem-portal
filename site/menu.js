@@ -11,6 +11,14 @@
     gec.textContent = 'İçeriğe geç';
     document.body.prepend(gec);
   }
+  /* Üst çubuk, taslak şeridinin hemen altında durur; şerit kaydırılınca en üste yapışır */
+  const serit = document.querySelector('.taslak-serit');
+  if (ust && serit) {
+    const yerles = () => { ust.style.top = Math.max(0, Math.round(serit.getBoundingClientRect().bottom)) + 'px'; };
+    addEventListener('scroll', yerles, { passive: true });
+    addEventListener('resize', yerles);
+    yerles();
+  }
   if (!menu) return;
   if (!menu.id) menu.id = 'anaMenu';
   const d = document.createElement('button');
