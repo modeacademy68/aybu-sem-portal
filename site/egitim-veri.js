@@ -198,6 +198,6 @@ Object.assign(window.EGITIM.kurslar, {
 });
 window.EGITIM.kursGruplari.unshift({
   id: 'drone', ad: 'Drone Eğitimleri', yas: '10–18', one: true,
-  ozet: 'Kafesli mini drone ile ilk uçuş, simülatörde FPV pilotluğu, ardından gerçek FPV drone ile parkur.',
+  ozet: 'Kafesli sahada drone futboluyla ilk uçuş, simülatörde FPV pilotluğu, ardından gerçek FPV drone ile parkur.',
   k: ['dr1', 'dr2', 'dr3'],
 });

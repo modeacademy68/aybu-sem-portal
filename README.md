@@ -27,3 +27,10 @@ http://localhost:3430 adresinde açılır. Ek paket gerekmez.
 - Fotoğraflar yapay zekâ ile üretilmiş temsilî görsellerdir.
 - Başvuru formu örnektir, bilgi göndermez.
 - Ücret, takvim ve sertifika ifadeleri Merkez ile birlikte kesinleştirilecektir.
+
+## Elle düzeltme (yalnız yerelde)
+
+`node sunucu.js` ile açılan sayfaların sol altında **✎ Elle düzelt** düğmesi vardır.
+Yazıya tıklayıp değiştirin, görsele tıklayıp yeni dosya seçin, **Kaydet** deyin.
+Değişiklik kaynak dosyaya yazılır, önceki hâli `yedek/` klasörüne alınır. Bu mod `site/` içinde yer almaz, yayına çıkmaz.
+Sayılar gibi hesaplanan değerler buradan değişmez.

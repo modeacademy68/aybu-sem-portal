@@ -1,3 +1,4 @@
 .claude-flow/
 node_modules/
 *.log
+yedek/
