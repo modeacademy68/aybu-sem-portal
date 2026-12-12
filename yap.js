@@ -58,7 +58,7 @@ const sayfa = (s) => `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="stil.css?v=${V}">
-<link rel="stylesheet" href="aybu.css?v=7${V}">
+<link rel="stylesheet" href="aybu.css?v=8">
 </head>
 <body class="${s.sinif}" data-akademi="${s.anahtar}">
 
@@ -74,6 +74,7 @@ const sayfa = (s) => `<!DOCTYPE html>
     <a href="bilisim-akademisi.html"${s.anahtar === 'bilisim' ? ' aria-current="page"' : ''}>Bilişim Akademisi</a>
     <a href="egitimler.html">Tüm kurslar</a>
     <a href="robot/">Robot Atölyesi</a>
+    <a href="index.html#veliler">Veliler</a>
     <a href="index.html#sertifika">Sertifika</a>
     <a href="index.html#sss">Sorular</a>
   </nav>
@@ -139,17 +140,41 @@ ${s.uc.map(([b, m], i) => `      <article${i === 2 ? ' class="belediye-koyu"' : 
 </section>
 </main>
 
-<footer class="alt">
-  <img class="alt-logo" src="img/aybu-logo.png" alt="Ankara Yıldırım Beyazıt Üniversitesi logosu" width="99" height="99" loading="lazy">
-  <p>Ankara Yıldırım Beyazıt Üniversitesi · Sürekli Eğitim Merkezi · ${s.ad}</p>
-  <p class="not">Öneri taslağıdır; önizleme amaçlıdır, resmî bir AYBÜ sayfası değildir. Yaş aralıkları, ücret ve takvim Merkez ile birlikte kesinleştirilecektir. Fotoğraflar yapay zekâ ile üretilmiş temsilî görsellerdir.</p>
-  <a class="alt-mode" href="https://modeacademy.tr" target="_blank" rel="noopener"><span>Eğitim içerikleri</span><img src="img/mode-academy-logo.webp" alt="Mode Academy" loading="lazy"></a>
+<footer class="alt alt2">
+  <div class="kap alt-izgara">
+    <div class="alt-kimlik">
+      <img class="alt-logo" src="img/aybu-logo.png" alt="Ankara Yıldırım Beyazıt Üniversitesi logosu" width="99" height="99" loading="lazy">
+      <p><b>Sürekli Eğitim Merkezi · ${s.ad}</b><span>Ankara Yıldırım Beyazıt Üniversitesi</span></p>
+    </div>
+    <nav aria-label="Akademiler">
+      <b>Akademiler</b>
+      <a href="cocuk-universitesi.html">Çocuk Üniversitesi</a>
+      <a href="bilisim-akademisi.html">Bilişim Akademisi</a>
+      <a href="egitimler.html">Tüm kurslar</a>
+    </nav>
+    <nav aria-label="Portal">
+      <b>Portal</b>
+      <a href="robot/">Robot Atölyesi</a>
+      <a href="index.html#veliler">Veliler için</a>
+      <a href="index.html#sertifika">Sertifika</a>
+      <a href="index.html#sss">Sık sorulan sorular</a>
+    </nav>
+    <div class="alt-basvur">
+      <b>Başvuru</b>
+      <p>İki akademi için tek form. 18 yaşından küçükler için formu veli doldurur.</p>
+      <a class="dugme dugme-kucuk" href="basvuru.html">Başvur</a>
+    </div>
+  </div>
+  <div class="kap alt-son">
+    <p class="not">Öneri taslağıdır; önizleme amaçlıdır, resmî bir AYBÜ sayfası değildir. Yaş aralıkları, ücret ve takvim Merkez ile birlikte kesinleştirilecektir. Fotoğraflar yapay zekâ ile üretilmiş temsilî görsellerdir.</p>
+    <a class="alt-mode" href="https://modeacademy.tr" target="_blank" rel="noopener"><span>Eğitim içerikleri</span><img src="img/mode-academy-logo.webp" alt="Mode Academy" loading="lazy"></a>
+  </div>
 </footer>
 
 <script src="ayar.js?v=${V}"></script>
 <script src="egitim-veri.js?v=${V}"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="portal.js?v=${V}"></script>
+<script src="portal.js?v=4"></script>
 <script src="menu.js?v=4${V}"></script>
 </body>
 </html>

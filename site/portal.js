@@ -53,10 +53,11 @@
     const anahtar = kap.dataset.grupKartlari, a = P.akademiler[anahtar];
     kap.innerHTML = gruplar(anahtar).map((g) => `
       <a class="gk${g.one ? ' one' : ''}" href="${a.sayfa}#grup=${g.id}">${g.one ? '<em class="one-rozet">Öne çıkan</em>' : ''}
-        <span class="gk-seri${g.kurslar.length === 1 ? ' tek' : ''}">${g.kurslar.slice(0, 4).map((k) => `<img src="img/yol/${k.g}.webp" alt="" loading="lazy">`).join('')}</span>
+        <span class="gk-kapak"><img src="img/yol/${g.kurslar[0].g}.webp" alt="" loading="lazy"><span class="gk-say">${g.kurslar.length} kurs</span></span>
         <b>${g.ad}</b>
         <span class="gk-ozet">${g.ozet}</span>
-        <span class="gk-alt"><i>${g.kurslar.length} kurs</i><i>${g.yasYazi}</i></span>
+        <span class="gk-adim" aria-hidden="true">${g.kurslar.map((k) => `<i class="s-${k.sv}"></i>`).join('')}</span>
+        <span class="gk-alt"><i>${g.yasYazi}</i><i>${g.kurslar[0].sv === g.kurslar[g.kurslar.length - 1].sv ? SEVIYE[g.kurslar[0].sv] : SEVIYE[g.kurslar[0].sv] + ' → ' + SEVIYE[g.kurslar[g.kurslar.length - 1].sv]}</i></span>
       </a>`).join('');
   });
 
