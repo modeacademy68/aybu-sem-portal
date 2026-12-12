@@ -58,7 +58,7 @@ const sayfa = (s) => `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="stil.css?v=${V}">
-<link rel="stylesheet" href="aybu.css?v=5${V}">
+<link rel="stylesheet" href="aybu.css?v=6${V}">
 </head>
 <body class="${s.sinif}" data-akademi="${s.anahtar}">
 
@@ -73,6 +73,7 @@ const sayfa = (s) => `<!DOCTYPE html>
     <a href="cocuk-universitesi.html"${s.anahtar === 'cocuk' ? ' aria-current="page"' : ''}>Çocuk Üniversitesi</a>
     <a href="bilisim-akademisi.html"${s.anahtar === 'bilisim' ? ' aria-current="page"' : ''}>Bilişim Akademisi</a>
     <a href="egitimler.html">Tüm kurslar</a>
+    <a href="robot/">Robot Atölyesi</a>
     <a href="index.html#sertifika">Sertifika</a>
     <a href="index.html#sss">Sorular</a>
   </nav>

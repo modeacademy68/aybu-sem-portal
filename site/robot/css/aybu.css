@@ -1,0 +1,29 @@
+/* AYBÜ Sürekli Eğitim Merkezi renkleri: uygulamanın kendi stillerinden sonra yüklenir */
+:root{
+  --bg:#041c29;
+  --panel:#06283a;
+  --panel-2:#0a3549;
+  --line:#12425a;
+  --line-2:#1d5c75;
+  --text:#eef5f6;
+  --muted:#9dbcc5;
+  --accent:#22b8c9;
+  --accent-hover:#4fd0de;
+  --accent-ink:#04212b;
+  --blue:#5fd3e0;
+  --blue-soft:rgba(34,184,201,.14);
+  --cyan:#5fd3e0;
+  --violet:#5fd3e0;
+  --orange:#f6b93b;
+  --gold:#f6b93b;
+  --sans:"Onest",system-ui,"Segoe UI",sans-serif;
+}
+body{background:radial-gradient(1200px 520px at 18% -8%,rgba(34,184,201,.12),transparent 70%),var(--bg)!important;background-attachment:fixed!important}
+.topbar{background:rgba(4,28,41,.94)!important}
+.brand-logo{filter:none!important}
+/* Portala dönüş */
+.aybu-don{display:flex;align-items:center;gap:8px;flex:none;color:var(--text);text-decoration:none;font:600 13px/1.2 var(--sans);padding:6px 10px 6px 6px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04)}
+.aybu-don:hover{border-color:var(--accent)}
+.aybu-don img{width:30px;height:30px;border-radius:50%;background:#fff;padding:1px}
+.aybu-don span{white-space:nowrap}
+@media (max-width:1180px){.aybu-don span{display:none}.aybu-don{padding:4px}}

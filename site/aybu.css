@@ -174,3 +174,9 @@ header.ust{transition:background .3s}
   .one-adim{gap:8px}
   .gk{padding:14px}
 }
+/* Robot Atölyesi vitrini: Drone bölümünün altında, görseli sağda */
+.one-cikan:has(+ .one-cikan){margin-bottom:28px}
+.one-robot{grid-template-columns:1fr 1.15fr}
+.one-robot .one-gorsel{order:2}
+.one-robot .one-rozet{background:var(--turkuaz);color:#04212b}
+@media (max-width:900px){.one-robot{grid-template-columns:1fr}.one-robot .one-gorsel{order:0}}

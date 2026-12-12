@@ -91,7 +91,7 @@ http.createServer(async (req, res) => {
     if (hata || !st.isFile()) { res.writeHead(404); return res.end('Bulunamadı'); }
     const uz = path.extname(dosya);
     const tur = TUR[uz] || 'application/octet-stream';
-    if (uz === '.html') {   // yerelde düzeltme betiği eklenir; dosyanın kendisi değişmez
+    if (uz === '.html' && !yol.startsWith('/robot/')) {   // yerelde düzeltme betiği eklenir; dosyanın kendisi değişmez
       const html = fs.readFileSync(dosya, 'utf8').replace('</body>', '<script src="/_duzelt.js"></script>\n</body>');
       res.writeHead(200, { 'Content-Type': tur, 'Cache-Control': 'no-store' });
       return res.end(html);
