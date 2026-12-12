@@ -27,7 +27,7 @@
 
   /* Sayılar */
   const grupKurs = new Set(); (E.kursGruplari || []).forEach((g) => g.k.forEach((id) => grupKurs.add(id)));
-  const gercek = [...grupKurs].map((id) => K[id]).filter((k) => k && !k.plan);
+  const gercek = [...grupKurs].map((id) => K[id]).filter((k) => k && !k.plan && !k.paket);
   $('#ehSayilar').innerHTML = [
     [(E.kursGruplari || []).length, 'kurs grubu'],
     [gercek.length, 'hazır kurs'],

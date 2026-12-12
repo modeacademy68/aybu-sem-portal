@@ -32,7 +32,7 @@
   }
   const ozet = (anahtar) => {
     const gs = gruplar(anahtar);
-    const kurs = new Set(gs.flatMap((g) => g.k));
+    const kurs = new Set(gs.flatMap((g) => g.k).filter((id) => !K[id].paket));
     return { grup: gs.length, kurs: kurs.size, ders: [...kurs].reduce((t, id) => t + (K[id].ders || 0), 0) };
   };
 
@@ -53,7 +53,7 @@
     const anahtar = kap.dataset.grupKartlari, a = P.akademiler[anahtar];
     kap.innerHTML = gruplar(anahtar).map((g) => `
       <a class="gk${g.one ? ' one' : ''}" href="${a.sayfa}#grup=${g.id}">${g.one ? '<em class="one-rozet">Öne çıkan</em>' : ''}
-        <span class="gk-kapak"><img src="img/yol/${g.kurslar[0].g}.webp" alt="" loading="lazy"><span class="gk-say">${g.kurslar.length} kurs</span></span>
+        <span class="gk-kapak"><img src="img/yol/${(g.kapak ? K[g.kapak] : g.kurslar[0]).g}.webp" alt="" loading="lazy"><span class="gk-say">${g.kurslar.length} kurs</span></span>
         <b>${g.ad}</b>
         <span class="gk-ozet">${g.ozet}</span>
         <span class="gk-adim" aria-hidden="true">${g.kurslar.map((k) => `<i class="s-${k.sv}"></i>`).join('')}</span>
