@@ -1,7 +1,7 @@
 # AYBÜ Sürekli Eğitim Merkezi · Çocuk Üniversitesi ve Bilişim Akademisi (öneri taslağı)
 
 Ankara Yıldırım Beyazıt Üniversitesi Sürekli Eğitim Merkezine sunulmak üzere hazırlanmış portal önerisi.
-Üniversitenin onayı olmadan yayınlanmaz; sayfalar arama motorlarına kapalıdır (noindex).
+Önizleme amaçlıdır, resmî bir AYBÜ sayfası değildir; sayfalar arama motorlarına kapalıdır (noindex).
 
 ## Çalıştırma
 
