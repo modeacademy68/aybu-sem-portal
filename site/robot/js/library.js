@@ -41,7 +41,7 @@
       const items = this.items();
       dlg.innerHTML = `
         <div class="lib2-head">
-          <div class="lib2-title"><img src="assets/logo-192.png?v=6" alt=""/><div><h2>Parça Kütüphanesi</h2><p>${this.onPick ? 'Bir parçaya tıkla, sonra <b>➕ Ekle</b>.' : 'Robotik setindeki parçaları incele. Atölyede ya da garajda kullanabilirsin.'}</p></div></div>
+          <div class="lib2-title"><img src="assets/logo-192.png?v=7" alt=""/><div><h2>Parça Kütüphanesi</h2><p>${this.onPick ? 'Bir parçaya tıkla, sonra <b>➕ Ekle</b>.' : 'Robotik setindeki parçaları incele. Atölyede ya da garajda kullanabilirsin.'}</p></div></div>
           <input type="search" class="lib2-search" placeholder="🔎 Ara: servo, LED, sensör…" value="${esc(this.q)}"/>
           <label class="lib2-sim"><input type="checkbox" ${this.simOnly ? 'checked' : ''}/> Sadece çalışanlar ✔</label>
           <button class="lib2-x" data-close aria-label="Kapat">✕</button>

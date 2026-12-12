@@ -829,7 +829,7 @@
         if (R.phase === 'ready') actions = `<button type="button" class="rd-btn" id="rdShow">Sıralamayı göster</button>${comp.status !== 'finished' ? '<button type="button" class="rd-btn ghost" id="rdGo">Yeniden koştur</button>' : ''}<span class="rd-note">${comp.status === 'finished' ? 'Bu yarışmanın sonuçları yayında.' : 'Tüm araçlar koştu.'}</span>`;
       }
       root.innerHTML = `<div class="rd-in">
-        <header class="rd-top"><div class="rd-brand"><img src="assets/logo.png" alt="" width="40" height="40"/><span>AYBÜ Robot Atölyesi · Yarış günü</span></div>
+        <header class="rd-top"><div class="rd-brand"><img src="assets/logo.png?v=7" alt="" width="40" height="40"/><span>AYBÜ Robot Atölyesi · Yarış günü</span></div>
           <div class="rd-tools"><button type="button" class="rd-tool" id="rdFull">${document.fullscreenElement ? 'Tam ekrandan çık' : 'Tam ekran'}</button><button type="button" class="rd-tool" id="rdClose" ${R.running ? 'disabled' : ''}>Kapat</button></div></header>
         <div class="rd-hero"><h1>${esc(comp.name)}</h1><p>${esc(comp.roomName)} · ${comp.laps} tur · ${comp.kind === 'team' ? 'Takımlar' : 'Bireysel'} · çarpma +${comp.hitPen} sn${comp.raceAt ? ' · ' + fmtDate(comp.raceAt) : ''}</p></div>
         <main class="rd-main">${main}</main>

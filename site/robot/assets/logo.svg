@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="k"><path d="M256 40 440 108v160c0 98-78 172-184 206C150 440 72 366 72 268V108z"/></clipPath>
+  </defs>
+  <path d="M256 22 458 96v172c0 108-86 190-202 226C140 458 54 376 54 268V96z" fill="#22b8c9"/>
+  <path d="M256 40 440 108v160c0 98-78 172-184 206C150 440 72 366 72 268V108z" fill="#06283a"/>
+  <g clip-path="url(#k)">
+    <path d="M72 300 256 236l184 64v200H72z" fill="#0a3549"/>
+    <!-- gövde -->
+    <rect x="150" y="338" width="212" height="170" rx="34" fill="#22b8c9"/>
+    <circle cx="256" cy="392" r="24" fill="#06283a"/>
+    <circle cx="256" cy="392" r="12" fill="#f6b93b"/>
+  </g>
+  <!-- anten -->
+  <rect x="249" y="92" width="14" height="52" rx="7" fill="#9dbcc5"/>
+  <circle cx="256" cy="88" r="18" fill="#f6b93b"/>
+  <!-- boyun -->
+  <rect x="228" y="306" width="56" height="40" fill="#9dbcc5"/>
+  <!-- kulaklar -->
+  <rect x="112" y="192" width="40" height="68" rx="14" fill="#22b8c9"/>
+  <rect x="360" y="192" width="40" height="68" rx="14" fill="#22b8c9"/>
+  <!-- kafa -->
+  <rect x="140" y="138" width="232" height="180" rx="46" fill="#eef5f6"/>
+  <rect x="168" y="172" width="176" height="78" rx="34" fill="#06283a"/>
+  <circle cx="214" cy="211" r="19" fill="#22b8c9"/>
+  <circle cx="298" cy="211" r="19" fill="#22b8c9"/>
+  <circle cx="220" cy="205" r="6" fill="#eef5f6"/>
+  <circle cx="304" cy="205" r="6" fill="#eef5f6"/>
+  <rect x="212" y="274" width="88" height="14" rx="7" fill="#22b8c9"/>
+</svg>
