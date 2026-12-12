@@ -192,7 +192,7 @@ window.EGITIM.kursGruplari = [{"id":"oyun","ad":"Oyun Geliştirme","yas":"12–1
 
 /* AYBÜ SEM eki: öne çıkan Drone eğitimleri (10 yaş ve üzeri) */
 Object.assign(window.EGITIM.kurslar, {
-  dr1: { ad: 'Drone Cube', ders: 0, g: 'drone-cube', r: [1, 2] },
+  dr1: { ad: 'Drone Cup', ders: 0, g: 'drone-cube', r: [1, 2] },
   dr2: { ad: 'Drone FPV Simülasyon', ders: 0, g: 'drone-sim', r: [2, 3], on: ['dr1'] },
   dr3: { ad: 'Drone FPV', ders: 0, g: 'drone-fpv', r: [4, 5], on: ['dr2'] },
 });
