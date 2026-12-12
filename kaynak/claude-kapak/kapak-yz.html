@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:960px;height:540px;overflow:hidden;background:#14151d;font-family:"Segoe UI",system-ui,sans-serif;color:#fff}
+.k{position:relative;width:960px;height:540px;background:radial-gradient(900px 500px at 78% 40%,var(--isik),transparent 62%),#14151d}
+.sol{position:absolute;left:52px;top:0;bottom:0;width:372px;display:flex;flex-direction:column;justify-content:center}
+.hap{align-self:flex-start;background:#e9835c;color:#fff;font-weight:700;font-size:17px;padding:7px 16px;border-radius:999px;margin-bottom:22px}
+.cl{font-size:60px;font-weight:800;line-height:1;letter-spacing:-1px}
+.bas{font-size:40px;font-weight:800;line-height:1.1;color:#f08a5d;margin:10px 0 18px;letter-spacing:-.5px}
+.alt{font-size:19.5px;line-height:1.45;color:#d9dbe6;max-width:340px}
+.no{position:absolute;left:52px;bottom:34px;font-size:15px;font-weight:700;color:#8f93a8;letter-spacing:.5px}
+.pan{position:absolute;right:44px;top:56px;width:456px;height:428px;border-radius:22px;background:#1d1f2c;border:1px solid #303346;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.cub{position:absolute;top:0;left:0;right:0;height:38px;background:#262939;display:flex;align-items:center;gap:7px;padding:0 14px}
+.cub i{width:11px;height:11px;border-radius:50%;background:#ef6a6a}.cub i:nth-child(2){background:#f6c453}.cub i:nth-child(3){background:#5fd38d}
+.cub b{margin-left:10px;height:18px;flex:1;border-radius:9px;background:#1d1f2c}
+.ic{position:absolute;inset:38px 0 0 0}
+.t{position:absolute}
+</style></head><body><div class="k" id="k"></div>
+<script>
+const T='#34c6c0',O='#f08a5d',Y='#f6c453',P='#8b7cf6',R='#ef6aa0',G='#5fd38d',B='#5aa9f5',D='#2b2e40',L='#3a3e55';
+const kutu=(x,y,w,h,c,r=8,ek='')=>`<div class="t" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${c};border-radius:${r}px;${ek}"></div>`;
+const cub=(ic)=>`<div class="cub"><i></i><i></i><i></i><b></b></div><div class="ic">${ic}</div>`;
+const svg=(ic,w=456,h=428)=>`<svg class="t" style="left:0;top:0" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none">${ic}</svg>`;
+const V={
+1:()=>{const g=['linear-gradient(160deg,#243a6b,#7a4a8f 55%,#f08a5d)','linear-gradient(160deg,#0f3d3e,#34c6c0 70%,#f6c453)','linear-gradient(200deg,#3a1f52,#ef6aa0 60%,#f6c453)','linear-gradient(160deg,#12213f,#5aa9f5 65%,#d9f0ff)'];
+  let h=kutu(22,22,412,96,'#262939',16)+kutu(42,42,300,11,'#d9dbe6',6)+kutu(42,62,236,11,'#d9dbe6',6)+kutu(42,82,150,11,L,6)+kutu(198,78,3,19,Y,1)+kutu(370,70,44,34,Y,12)+svg('<path d="M384 87 h16 M394 80 l7 7 l-7 7" stroke="#14151d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>');
+  [0,1,2,3].forEach(i=>{const x=22+(i%2)*210,y=134+Math.floor(i/2)*128;h+='<div class="t" style="left:'+x+'px;top:'+y+'px;width:202px;height:120px;border-radius:14px;background:'+g[i]+';'+(i==1?'outline:3px solid '+Y+';':'')+'"></div>';});
+  h+=svg('<circle cx="168" cy="170" r="18" fill="#ffe9a8"/><path d="M22 254 L80 196 L122 232 L160 204 L224 254Z" fill="#1a1c2b" opacity=".8"/><path d="M232 254 L290 190 L330 226 L372 176 L434 254Z" fill="#0c2c2d" opacity=".75"/><circle cx="123" cy="322" r="30" fill="#fff" opacity=".9"/><path d="M70 382 C70 340 176 340 176 382Z" fill="#fff" opacity=".9"/><path d="M232 382 L300 300 L340 340 L380 310 L434 382Z" fill="#fff" opacity=".85"/><circle cx="400" cy="290" r="14" fill="#fff"/>');return cub(h);},
+2:()=>{let h='<div class="t" style="left:22px;top:22px;width:412px;height:232px;border-radius:16px;background:linear-gradient(170deg,#1b2a5c,#6a4ea0 55%,#f08a5d)"></div>'+
+  svg('<circle cx="340" cy="84" r="30" fill="#ffe9a8"/><path d="M22 254 L120 150 L190 210 L260 130 L350 220 L434 170 V254Z" fill="#14151d" opacity=".75"/><circle cx="228" cy="138" r="34" fill="rgba(20,21,29,.6)"/><path d="M217 120 l30 18 l-30 18z" fill="#fff"/><g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"><path d="M40 60 v-20 h20 M416 60 v-20 h-20 M40 216 v20 h20 M416 216 v20 h-20"/></g><path d="M60 196 h70 m-12 -9 l12 9 l-12 9" stroke="'+Y+'" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')+
+  kutu(40,232,376,5,'rgba(255,255,255,.35)',3)+kutu(40,232,150,5,Y,3)+kutu(184,226,16,16,'#fff',8);
+  h+=kutu(22,270,412,70,'#0e0f15',12);for(let i=0;i<14;i++)h+=kutu(32+i*29.4,275,14,8,'#3a3e55',2)+kutu(32+i*29.4,327,14,8,'#3a3e55',2);
+  ['#34507f','#7a4a8f','#b3613f','#2f6f6c','#8a5a2b'].forEach((c,i)=>{h+=kutu(30+i*81,288,75,34,c,5,i==2?'outline:3px solid '+Y:'');});
+  h+=kutu(22,352,120,22,P,6)+kutu(148,352,150,22,B,6)+kutu(304,352,130,22,O,6);return cub(h);},
+3:()=>{let h='<div class="t" style="inset:0;background:linear-gradient(#241a45,#1d1f2c)"></div>';
+  for(let i=0;i<46;i++){const v=12+Math.abs(Math.sin(i*.8)*Math.sin(i*.23+.6))*120;h+=kutu(22+i*9,120-v/2,5,v,i<28?Y:L,3);}
+  h+=kutu(22,214,412,56,'#262939',14)+svg('<circle cx="54" cy="242" r="18" fill="'+Y+'"/><path d="M48 233 l15 9 l-15 9z" fill="#14151d"/>')+kutu(86,238,300,8,L,4)+kutu(86,238,170,8,Y,4)+kutu(248,232,20,20,'#fff',10)+kutu(398,236,22,12,L,6);
+  [[T,200],[R,300],[B,140],[P,250]].forEach(([c,w],i)=>{h+=kutu(22,286+i*30,46,22,'#262939',6)+kutu(34,293+i*30,22,8,c,4)+kutu(76,286+i*30,358,22,'#262939',6)+kutu(76+(i*37)%90,286+i*30,w,22,c,6,'opacity:.85');});
+  h+=svg('<path d="M372 90 v-52 l34 -10 v52" stroke="'+R+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="362" cy="92" r="12" fill="'+R+'"/><circle cx="396" cy="82" r="12" fill="'+R+'"/>');return h;},
+4:()=>{const kar=(x,y,c,d)=>'<g transform="translate('+x+' '+y+') rotate('+d+')"><path d="M-22 78 C-22 44 22 44 22 78Z" fill="'+c+'"/><circle cx="0" cy="26" r="20" fill="#f3c9a5"/><path d="M-20 22 C-20 -4 20 -4 20 22 C10 10 -10 10 -20 22Z" fill="#2a2338"/><circle cx="-7" cy="28" r="2.6" fill="#14151d"/><circle cx="7" cy="28" r="2.6" fill="#14151d"/></g>';
+  let h='<div class="t" style="left:22px;top:22px;width:412px;height:210px;border-radius:16px;background:linear-gradient(170deg,#12324a,#2f6f8f 55%,#f6c453)"></div>'+
+  svg('<clipPath id="s"><rect x="22" y="22" width="412" height="210" rx="16"/></clipPath><g clip-path="url(#s)"><circle cx="350" cy="76" r="28" fill="#fff3c4"/><path d="M22 232 L110 150 L170 196 L250 130 L330 200 L434 160 V232Z" fill="#0e2433"/><rect x="22" y="206" width="412" height="26" fill="#1d4a3a"/>'+kar(150,140,O,-8)+kar(250,146,T,6)+'</g><g transform="translate(330 150) rotate(-10)"><rect x="0" y="20" width="92" height="58" rx="6" fill="#14151d" stroke="#fff" stroke-width="3"/><rect x="0" y="0" width="92" height="18" rx="4" fill="#fff"/><path d="M10 0 l10 18 M32 0 l10 18 M54 0 l10 18 M76 0 l10 18" stroke="#14151d" stroke-width="7"/><rect x="12" y="34" width="50" height="6" rx="3" fill="#8f93a8"/><rect x="12" y="48" width="68" height="6" rx="3" fill="#8f93a8"/></g>');
+  [0,1,2,3,4].forEach(i=>{h+=kutu(22+i*84,248,76,46,['#2f6f8f','#34507f','#7a4a8f','#b3613f','#2f6f6c'][i],8,i==1?'outline:3px solid '+Y:'');});
+  [[T,[0,90,200,330]],[R,[40,150,260]],[P,[20,120,240,360]]].forEach(([c,k],i)=>{h+=kutu(22,310+i*24,412,16,'#262939',5);k.forEach(x=>{h+=kutu(40+x,311+i*24,14,14,c,3,'transform:rotate(45deg) scale(.72)');});});
+  h+=kutu(150,302,3,80,'#fff',1)+kutu(144,298,15,10,'#fff',3);return cub(h);}
+};
+const BILGI=[null,['Prompt Yazımı ve Görsel Tasarım','İstem yazma, stil, kamera, ışık ve afiş üretimi',115,Y],['Video Üretimi','Flow ve Dreamina ile klip, kamera hareketi, kompozisyon',88,B],['Müzik ve Ses','Seslendirme, ses efekti, müzik ve video düzenleme',52,R],['Animasyon Filmi','Senaryodan kurguya kısa animasyon filmi',47,T]];
+const n=+(new URLSearchParams(location.search).get('n')||1),b=BILGI[n];
+const k=document.getElementById('k');k.style.setProperty('--isik',b[3]+'33');
+k.innerHTML='<div class="sol"><span class="hap" style="background:#f6b93b;color:#14151d">Atölye '+n+' · '+b[2]+' ders</span><div class="cl" style="font-size:46px">Yapay Zekâ ile</div><div class="bas" style="color:#f6b93b;font-size:'+(b[0].length>20?32:40)+'px">'+b[0]+'</div><div class="alt">'+b[1]+'</div></div><div class="no">TEMEL YAPAY ZEKÂ EĞİTİMLERİ · '+n+'/4</div><div class="pan">'+V[n]()+'</div>';
+</script></body></html>
