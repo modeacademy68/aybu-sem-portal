@@ -272,3 +272,5 @@ header.ust{transition:background .3s}
 }
 @media (min-width:981px) and (max-width:1180px){.amblem-yazi{white-space:nowrap;font-size:.92rem}.amblem-yazi small{display:none}}
 .yol-bas p+p{margin-top:10px}
+.one-gorsel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#06283a}
+@media (max-width:900px){.one-robot .one-gorsel{min-height:0;aspect-ratio:16/9}}
