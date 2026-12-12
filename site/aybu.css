@@ -148,3 +148,8 @@ body.a-cocuk .adim-no{box-shadow:0 4px 12px rgba(246,185,59,.4)}
 .gk-seri.tek{height:auto;aspect-ratio:16/9}
 /* Az kurslu grupta kapaklar dev boyuta büyümesin */
 @media (min-width:821px){.kurs-sira{grid-auto-columns:minmax(150px,300px);justify-content:start}}
+
+/* Altbilgide sade Mode Academy imzası */
+.alt-mode{display:inline-flex;align-items:center;gap:10px;margin-top:22px;text-decoration:none;color:rgba(255,255,255,.55);font-size:.78rem;letter-spacing:.04em;opacity:.6;transition:opacity .2s}
+.alt-mode:hover{opacity:1}
+.alt-mode img{height:22px;width:auto;display:block;filter:brightness(0) invert(1)}
