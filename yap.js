@@ -172,7 +172,7 @@ ${s.uc.map(([b, m], i) => `      <article${i === 2 ? ' class="belediye-koyu"' : 
 </footer>
 
 <script src="ayar.js?v=${V}"></script>
-<script src="egitim-veri.js?v=5"></script>
+<script src="egitim-veri.js?v=6"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="portal.js?v=5"></script>
 <script src="menu.js?v=4${V}"></script>
