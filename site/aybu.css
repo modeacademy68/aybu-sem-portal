@@ -145,7 +145,7 @@ body.a-cocuk .adim-no{box-shadow:0 4px 12px rgba(246,185,59,.4)}
 .alan-dugme .one-rozet{font-size:.6rem;padding:4px 7px;margin-left:4px}
 @media (max-width:900px){.one-cikan{grid-template-columns:1fr;margin-bottom:64px}.one-gorsel{min-height:220px}.one-yazi{padding:28px 22px}}
 /* Tek kurslu grupta kapak kesilmeden, tam görünür */
-.gk-seri.tek{height:auto;aspect-ratio:16/9}
+.gk-seri.tek img{object-position:50% 42%}
 /* Az kurslu grupta kapaklar dev boyuta büyümesin */
 @media (min-width:821px){.kurs-sira{grid-auto-columns:minmax(150px,300px);justify-content:start}}
 

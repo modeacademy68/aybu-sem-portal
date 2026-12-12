@@ -44,14 +44,14 @@ window.EGITIM = {
     u42: { ad: 'Unity ile Oyun Programlama (Seyyah 1)', ders: 129, g: '42', r: [0, 0] },
     u47: { ad: 'Unity ile Oyun Programlama (Kaşif 1)', ders: 164, g: '47', r: [1, 1], on: ['u42'] },
     cs7: { ad: 'C# Programlama', ders: 245, g: '7', r: [1, 2] },
-    u81: { ad: 'Unity ile Oyun Geliştirme', ders: 106, g: 'ug', r: [2, 3], on: ['u47', 'cs7'] },
+    u81: { ad: 'Unity ile Oyun Geliştirme 2', ders: 106, g: 'ug', r: [2, 3], on: ['u47', 'cs7'] },
     c105: { ad: 'Claude ile 3D Oyun Yapımı 1 · Oyunun Dünyası', ders: 108, g: '105', r: [0, 1] },
     c106: { ad: 'Claude ile 3D Oyun Yapımı 2 · Web’de Oyun', ders: 117, g: '106', r: [1, 2], on: ['c105'] },
     c107: { ad: 'Claude ile 3D Oyun Yapımı 3 · Unity’ye Taşı', ders: 49, g: '107', r: [2, 3], on: ['c106'] },
     c99: { ad: 'Claude Ustalık Serisi', ders: 306, g: '99', r: [1, 4] },
     ue12: { ad: 'Unreal Engine Çevre Tasarımı', ders: 51, g: '12', r: [0, 1] },
-    ue8: { ad: 'Unreal Engine ile Animasyon', ders: 44, g: '8', r: [0, 0], on: ['ue12'] },
-    ue15: { ad: 'Unreal Engine ile Animasyon · İkinci Kur', g: '15', r: [1, 2], on: ['ue8'] },
+    ue8: { ad: 'Unreal Engine ile Animasyon [Unreal Engine]', ders: 44, g: '8', r: [0, 0], on: ['ue12'] },
+    ue15: { ad: 'Unreal Engine ile Animasyon [Unreal Engine] · İkinci Kur', g: '15', r: [1, 2], on: ['ue8'] },
     bp: { g: 'bp', ad: 'UE Blueprint', plan: 1, r: [0, 2], on: ['ue8'] },
     cpp108: { g: 'cpp108', ad: 'Harezmî ile C++ Macerası', ders: 76, r: [0, 1] },
     cpp109: { g: 'cpp109', ad: 'Harezmî ile C++ 2 · Kalfalık Yolu', ders: 36, r: [1, 2], on: ['cpp108'] },
@@ -76,7 +76,7 @@ window.EGITIM = {
     tc46: { ad: 'Tinkercad Devrelere Giriş', ders: 66, g: '46', r: [0, 0] },
     tc49: { ad: 'Tinkercad ile Temel Devre Elemanları', ders: 62, g: '49', r: [0, 1], on: ['tc46'] },
     tc86: { ad: 'Tinkercad Devre Projeleri', ders: 42, g: '86', r: [1, 1], on: ['tc49'] },
-    ar103: { ad: 'Arduino ile Robotik Kodlama', ders: 103, g: '103', r: [1, 2], on: ['tc86'] },
+    ar103: { ad: 'Robotik Kodlama 2 Kodlama', ders: 103, g: '103', r: [1, 2], on: ['tc86'] },
     f90: { ad: 'Autodesk Fusion ile 3B Tasarım', ders: 182, g: '90', r: [1, 3] },
     f102: { ad: 'Autodesk Fusion ile Elektrikli Araç Tasarımı', ders: 106, g: '102', r: [2, 4], on: ['f90'] },
 
@@ -86,7 +86,7 @@ window.EGITIM = {
     yz58: { ad: 'Prompt Yazımı · Görsel Tasarım Atölyesi', ders: 115, g: '58', r: [0, 1] },
     yz60: { ad: 'Video Üretim Atölyesi', ders: 88, g: '60', r: [0, 1], on: ['yz58'] },
     yz56: { ad: 'Müzik ve Ses Atölyesi', ders: 52, g: '56', r: [0, 1] },
-    yz72: { ad: 'Animasyon Filmi Üretim Atölyesi', ders: 47, g: '72', r: [1, 2], on: ['yz60'] },
+    yz72: { ad: 'Animasyon [Unreal Engine] Filmi Üretim Atölyesi', ders: 47, g: '72', r: [1, 2], on: ['yz60'] },
     n54: { ad: 'Herkes İçin n8n: Temel Otomasyon', ders: 62, g: '54', r: [0, 1] },
     n55: { ad: 'n8n ile Kendi Chatbot’unu ve API’ni Tasarla', ders: 88, g: '55', r: [1, 2], on: ['n54'] },
     n78: { ad: 'n8n ve Yapay Zekâ ile Otonom İçerik Üretimi', ders: 102, g: '78', r: [2, 3], on: ['n55'] },
@@ -123,7 +123,7 @@ window.EGITIM = {
           ],
         },
         {
-          ad: 'Oyun Geliştirme', kisa: 'Game Dev', rotalar: [
+          ad: 'Oyun Geliştirme 2', kisa: 'Game Dev', rotalar: [
             { ad: 'Unreal Engine Game Developer', kur: 1, k: ['py20', 'ue12', 'ue8', 'bp', 'cpp108', 'cpp109', 'cpp110', 'uecpp'] },
             { ad: 'Unity Developer', kur: 1, k: ['u42', 'u47', 'cs7', 'u81'] },
             { ad: 'Game Developer Mid', kur: 2, k: ['c105', 'c106', 'c107', 'cs7', 'u81'] },
@@ -152,7 +152,7 @@ window.EGITIM = {
       dallar: [
         {
           ad: 'Sanat', kisa: 'Art', rotalar: [
-            { ad: 'Animasyon', kur: 2, k: ['b31', 'b38', 'b41', 'ue8', 'yz72'] },
+            { ad: 'Animasyon [Unreal Engine]', kur: 2, k: ['b31', 'b38', 'b41', 'ue8', 'yz72'] },
             { ad: '2D – 3D Art', kur: 1, k: ['b38', 'b9', 'b41', 'yz58'] },
             { ad: 'Costume Design', kur: 2, k: ['b38', 'b41', 'kos'] },
             { ad: '3D Painting', kur: 2, k: ['b38', 'b41', 'boy'] },
@@ -188,7 +188,7 @@ window.EGITIM = {
 };
 
 /* Kurs grupları: atölye panelindeki sıralı gruplar */
-window.EGITIM.kursGruplari = [{"id":"oyun","ad":"Oyun Geliştirme","yas":"12–18","ozet":"Python ve C# ile kod yaz, Unity’de kendi oyununu adım adım geliştir.","k":["py20","cs7","u42","u47","u81"]},{"id":"ml","ad":"Makine Öğrenmesi","yas":"10–15","ozet":"Gören, duyan ve öğrenen makineler; arada C++ ile gerçek kod.","k":["h87","cpp108","h100","h101"]},{"id":"temel-yz","ad":"Temel Yapay Zekâ Eğitimleri","yas":"10–18","ozet":"Yapay zekâ ile görsel, video, müzik ve animasyon filmi üret.","k":["yz58","yz60","yz56","yz72"]},{"id":"yz-unity","ad":"Yapay Zekâ (Kodsuz Unity)","yas":"12–18","ozet":"Yapay zekâ asistanıyla kod yazmadan 3B oyun dünyası kur, web’de ve Unity’de yayınla.","k":["c99","c105","c106","c107"]},{"id":"web","ad":"Web Tasarım","yas":"13–18","ozet":"HTML, CSS ve JavaScript ile kendi web sitesini yap ve yayınla.","k":["w91","w92"]},{"id":"c-ailesi","ad":"C Ailesi","yas":"12–18","ozet":"C# ile başla, C++’ta çıraklıktan ustalığa ilerle.","k":["cs7","cpp108","cpp109","cpp110"]},{"id":"roket","ad":"Roket","yas":"13–18","ozet":"Fusion’da roket gövdesini tasarla, C++ ile uçuş kontrol kodunu yaz.","k":["f90","cpp108","cpp109","cpp110"]},{"id":"elektrikli-araba","ad":"Elektrikli Araba","yas":"13–18","ozet":"C++ ile araç yazılımı, Fusion ile şasi ve elektrikli araç tasarımı.","k":["cpp108","cpp109","cpp110","f90","f102"]},{"id":"arduino","ad":"Arduino ile Robotik","yas":"11–18","ozet":"Arduino kartıyla sensör okuyan, motor süren robotlar kodla.","k":["ar103"]},{"id":"pictoblox","ad":"PictoBlox ile Makine Öğrenmesi","yas":"10–14","ozet":"Blok kodla yüz tanıyan, ses anlayan ve öğrenen projeler yap.","k":["h87","h100","h101"]},{"id":"python","ad":"Python ile Kodlama","yas":"12–18","ozet":"Python temelinden nesneye yönelik programlamaya, makine öğrenmesine.","k":["py20","py79","py89","rl104","ml94"]},{"id":"blender","ad":"Blender ile Tasarım","yas":"10–18","ozet":"Blender’da temel tasarımdan modellemeye.","k":["b31","b38","b41","b9"]},{"id":"animasyon","ad":"Animasyon","yas":"13–18","ozet":"Blender’da modelle, Twinmotion ve Unreal Engine’de sahne kur, hareket ver.","k":["b38","b41","tw6","ue12","ue8"]},{"id":"3b","ad":"3B Modelleme","yas":"10–16","ozet":"Tinkercad’de şekillerden devrelere, kodla modellemeye.","k":["tc44","tc48","tc84","tc46","tc49","tc86","tc88"]},{"id":"claude-oyun","ad":"Yapay Zekâ ile Oyun Geliştirme","yas":"12–18","ozet":"Yapay zekâ asistanıyla üç adımda 3B oyun; sonunda ustalık serisi.","k":["c105","c106","c107","c99"]},{"id":"n8n","ad":"n8n Ajan","yas":"14–18","ozet":"n8n ile otomasyon, sohbet botu ve yapay zekâ ajanları kur.","k":["n54","n55","n78","py20","py79"]}];
+window.EGITIM.kursGruplari = [{"id":"oyun","ad":"Oyun Geliştirme 2","yas":"12–18","ozet":"Python ve C# ile kod yaz, Unity’de kendi oyununu adım adım geliştir.","k":["py20","cs7","u42","u47","u81"]},{"id":"ml","ad":"Makine Öğrenmesi","yas":"10–15","ozet":"Gören, duyan ve öğrenen makineler; arada C++ ile gerçek kod.","k":["h87","cpp108","h100","h101"]},{"id":"temel-yz","ad":"Temel Yapay Zekâ Eğitimleri","yas":"10–18","ozet":"Yapay zekâ ile görsel, video, müzik ve animasyon filmi üret.","k":["yz58","yz60","yz56","yz72"]},{"id":"yz-unity","ad":"Oyun Geliştirme [Antigravity]","yas":"12–18","ozet":"Yapay zekâ asistanıyla kod yazmadan 3B oyun dünyası kur, web’de ve Unity’de yayınla.","k":["c99","c105","c106","c107"]},{"id":"web","ad":"Web Tasarım","yas":"13–18","ozet":"HTML, CSS ve JavaScript ile kendi web sitesini yap ve yayınla.","k":["w91","w92"]},{"id":"c-ailesi","ad":"C Ailesi","yas":"12–18","ozet":"C# ile başla, C++’ta çıraklıktan ustalığa ilerle.","k":["cs7","cpp108","cpp109","cpp110"]},{"id":"roket","ad":"Roket","yas":"13–18","ozet":"Fusion’da roket gövdesini tasarla, C++ ile uçuş kontrol kodunu yaz.","k":["f90","cpp108","cpp109","cpp110"]},{"id":"elektrikli-araba","ad":"Elektrikli Araba","yas":"13–18","ozet":"C++ ile araç yazılımı, Fusion ile şasi ve elektrikli araç tasarımı.","k":["cpp108","cpp109","cpp110","f90","f102"]},{"id":"arduino","ad":"Robotik Kodlama 2","yas":"11–18","ozet":"Arduino kartıyla sensör okuyan, motor süren robotlar kodla.","k":["ar103"]},{"id":"pictoblox","ad":"PictoBlox ile Makine Öğrenmesi","yas":"10–14","ozet":"Blok kodla yüz tanıyan, ses anlayan ve öğrenen projeler yap.","k":["h87","h100","h101"]},{"id":"python","ad":"Python ile Kodlama","yas":"12–18","ozet":"Python temelinden nesneye yönelik programlamaya, makine öğrenmesine.","k":["py20","py79","py89","rl104","ml94"]},{"id":"blender","ad":"Blender ile 3D Tasarım","yas":"10–18","ozet":"Blender’da temel tasarımdan modellemeye.","k":["b31","b38","b41","b9"]},{"id":"animasyon","ad":"Animasyon [Unreal Engine]","yas":"13–18","ozet":"Blender’da modelle, Twinmotion ve Unreal Engine’de sahne kur, hareket ver.","k":["b38","b41","tw6","ue12","ue8"]},{"id":"3b","ad":"3B Modelleme","yas":"10–16","ozet":"Tinkercad ile 3B Modelleme, Temel Devre Tasarımı, Blok Kodlama.","k":["tc44","tc48","tc84","tc46","tc49","tc86","tc88"]},{"id":"claude-oyun","ad":"Oyun Geliştirme [Cloud] 2","yas":"12–18","ozet":"Yapay zekâ asistanıyla üç adımda 3B oyun geliştirme.","k":["c105","c106","c107","c99"]},{"id":"n8n","ad":"n8n Ajan","yas":"14–18","ozet":"n8n ile otomasyon, sohbet botu ve yapay zekâ ajanları kur.","k":["n54","n55","n78","py20","py79"]}];
 
 /* AYBÜ SEM eki: öne çıkan Drone eğitimleri (10 yaş ve üzeri) */
 Object.assign(window.EGITIM.kurslar, {
