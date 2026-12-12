@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:960px;height:540px;overflow:hidden;background:#14151d;font-family:"Segoe UI",system-ui,sans-serif;color:#fff}
+.k{position:relative;width:960px;height:540px;background:radial-gradient(900px 500px at 78% 40%,var(--isik),transparent 62%),#14151d}
+.sol{position:absolute;left:52px;top:0;bottom:0;width:372px;display:flex;flex-direction:column;justify-content:center}
+.hap{align-self:flex-start;background:#e9835c;color:#fff;font-weight:700;font-size:17px;padding:7px 16px;border-radius:999px;margin-bottom:22px}
+.cl{font-size:60px;font-weight:800;line-height:1;letter-spacing:-1px}
+.bas{font-size:40px;font-weight:800;line-height:1.1;color:#f08a5d;margin:10px 0 18px;letter-spacing:-.5px}
+.alt{font-size:19.5px;line-height:1.45;color:#d9dbe6;max-width:340px}
+.no{position:absolute;left:52px;bottom:34px;font-size:15px;font-weight:700;color:#8f93a8;letter-spacing:.5px}
+.pan{position:absolute;right:44px;top:56px;width:456px;height:428px;border-radius:22px;background:#1d1f2c;border:1px solid #303346;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.cub{position:absolute;top:0;left:0;right:0;height:38px;background:#262939;display:flex;align-items:center;gap:7px;padding:0 14px}
+.cub i{width:11px;height:11px;border-radius:50%;background:#ef6a6a}.cub i:nth-child(2){background:#f6c453}.cub i:nth-child(3){background:#5fd38d}
+.cub b{margin-left:10px;height:18px;flex:1;border-radius:9px;background:#1d1f2c}
+.ic{position:absolute;inset:38px 0 0 0}
+.t{position:absolute}
+</style></head><body><div class="k" id="k"></div>
+<script>
+const T='#34c6c0',O='#f08a5d',Y='#f6c453',P='#8b7cf6',R='#ef6aa0',G='#5fd38d',B='#5aa9f5',D='#2b2e40',L='#3a3e55';
+const kutu=(x,y,w,h,c,r=8,ek='')=>`<div class="t" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${c};border-radius:${r}px;${ek}"></div>`;
+const cub=(ic)=>`<div class="cub"><i></i><i></i><i></i><b></b></div><div class="ic">${ic}</div>`;
+const svg=(ic,w=456,h=428)=>`<svg class="t" style="left:0;top:0" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none">${ic}</svg>`;
+const V={
+1:()=>{const s=[[O,60],['#d9dbe6',230],[L,180],[T,120],['#d9dbe6',260],[L,150],[G,90]];
+  return cub(`<div class="t" style="left:0;top:0;bottom:0;width:150px;background:#191b27;border-right:1px solid #303346"></div>`+
+  [0,1,2,3,4].map(i=>kutu(22+(i%3?16:0),26+i*34,16,13,i%3?L:Y,3)+kutu(46+(i%3?16:0),28+i*34,[70,52,60,74,44][i],9,'#4a4f6a',5)).join('')+
+  s.map((x,i)=>kutu(176,30+i*34,x[1],12,x[0],6)).join('')+kutu(176,30+7*34,12,18,O,2)+
+  `<div class="t" style="left:176px;top:300px;width:250px;height:62px;border-radius:14px;background:#262939;border:1px solid #3a3e55"></div>`+kutu(194,320,22,22,O,11)+kutu(228,318,150,10,'#d9dbe6',5)+kutu(228,336,96,10,L,5));},
+2:()=>cub(`<div class="t" style="inset:0;background:linear-gradient(135deg,#2a1f4d,#12324a)"></div>`+
+  svg(`<path d="M-20 250 C80 150 170 330 270 220 S420 130 480 210" stroke="${T}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16"/><path d="M-20 300 C90 210 190 380 300 270 S430 200 480 260" stroke="${R}" stroke-width="3" opacity=".7"/>
+  <circle cx="330" cy="120" r="54" fill="${O}"/><circle cx="330" cy="120" r="78" stroke="${O}" stroke-width="2" opacity=".5"/><circle cx="330" cy="120" r="102" stroke="${O}" stroke-width="1.5" opacity=".25"/>
+  <rect x="300" y="250" width="74" height="74" rx="16" fill="${Y}" transform="rotate(18 337 287)"/><rect x="286" y="246" width="74" height="74" rx="16" stroke="${Y}" stroke-width="2" opacity=".45" transform="rotate(8 323 283)"/>
+  <path d="M90 330 l34 -60 l34 60z" fill="${T}"/><path d="M70 334 l34 -60 l34 60z" stroke="${T}" stroke-width="2" opacity=".5"/>`,456,390)+
+  kutu(40,60,190,20,'#fff',10)+kutu(40,92,130,20,'#fff',10)+kutu(40,132,160,9,'#a9b0d0',5)+kutu(40,150,120,9,'#a9b0d0',5)+kutu(40,184,104,36,O,18)),
+3:()=>cub(kutu(24,22,196,216,'#262939',16)+kutu(42,42,120,11,'#d9dbe6',6)+kutu(42,62,80,11,L,6)+
+  [0,1,2].map(i=>`<div class="t" style="left:42px;top:${92+i*46}px;width:160px;height:36px;border-radius:10px;border:2px solid ${i==1?G:L};background:${i==1?'rgba(95,211,141,.14)':'transparent'}"></div>`+kutu(54,104+i*46,12,12,i==1?G:L,6)+kutu(76,105+i*46,[70,96,58][i],9,i==1?'#d9dbe6':'#5a5f7c',5)).join('')+
+  kutu(236,22,196,216,'#262939',16)+[70,120,92,156,110].map((h,i)=>kutu(256+i*33,214-h,22,h,[B,T,P,O,Y][i],6)).join('')+
+  kutu(24,254,408,114,'#262939',16)+kutu(46,280,364,8,L,4)+kutu(46,280,226,8,T,4)+kutu(260,270,28,28,'#fff',14)+
+  kutu(46,322,150,8,L,4)+kutu(46,322,70,8,O,4)+kutu(104,312,28,28,'#fff',14)+kutu(250,316,72,24,P,12)+kutu(334,316,76,24,L,12)),
+4:()=>{let h=`<div class="t" style="inset:0;background:linear-gradient(#2b3a78,#6a4ea0 55%,#e9835c)"></div>`+kutu(330,40,64,64,'#ffe9a8',32,'opacity:.95')+
+  kutu(-10,150,150,40,'#4a3f7d',20,'opacity:.6')+kutu(250,190,190,46,'#4a3f7d',23,'opacity:.6');
+  const p=[[0,340,170,90],[150,290,110,140],[300,230,160,200],[210,120,90,22],[60,190,80,22]];
+  p.forEach(([x,y,w,hh])=>{h+=kutu(x,y,w,hh,'#3b2a2a',0)+kutu(x,y,w,16,G,0);});
+  [[226,88],[256,88],[78,158],[346,198],[380,198]].forEach(([x,y])=>{h+=kutu(x,y,20,20,Y,10,'border:3px solid #c98f1e');});
+  h+=kutu(176,234,36,36,O,6)+kutu(170,222,48,18,'#e25b4b',4)+kutu(184,246,7,7,'#14151d',1)+kutu(198,246,7,7,'#14151d',1)+kutu(176,270,14,20,'#2b3a78',2)+kutu(198,270,14,20,'#2b3a78',2);
+  h+=kutu(400,196,34,34,P,8)+kutu(408,206,6,6,'#fff',3)+kutu(420,206,6,6,'#fff',3);
+  h+=[0,1,2].map(i=>kutu(20+i*26,20,18,18,R,9)).join('')+kutu(340,20,96,20,'rgba(20,21,29,.55)',10)+kutu(350,26,14,8,Y,4)+kutu(372,26,52,8,'#fff',4);
+  return cub(h);},
+5:()=>{const kup=(x,y,s,c)=>`<g transform="translate(${x} ${y})"><path d="M0 ${-s*.5} L${s*.87} 0 L0 ${s*.5} L${-s*.87} 0Z" fill="${c}"/><path d="M${-s*.87} 0 L0 ${s*.5} V${s*1.5} L${-s*.87} ${s}Z" fill="${c}" opacity=".62"/><path d="M${s*.87} 0 L0 ${s*.5} V${s*1.5} L${s*.87} ${s}Z" fill="${c}" opacity=".38"/></g>`;
+  let g='';for(let i=-6;i<=6;i++){g+=`<path d="M${228+i*52-312} ${300+180} L${228+i*52+312} ${300-180}" stroke="#34384e"/><path d="M${228+i*52-312} ${300-180} L${228+i*52+312} ${300+180}" stroke="#34384e"/>`;}
+  return cub(svg(g+kup(228,150,70,O)+kup(120,230,40,T)+kup(340,236,46,P)+kup(228,300,30,Y)+
+  `<ellipse cx="228" cy="210" rx="190" ry="110" stroke="${B}" stroke-width="1.5" stroke-dasharray="5 9" opacity=".8"/><circle cx="418" cy="208" r="9" fill="${B}"/><path d="M60 60 v-34 M60 60 h34 M60 60 l-24 20" stroke-width="3" stroke-linecap="round" stroke="#fff"/><circle cx="60" cy="22" r="6" fill="${G}"/><circle cx="98" cy="60" r="6" fill="${R}"/><circle cx="34" cy="82" r="6" fill="${B}"/>`,456,390));},
+6:()=>{let g='';for(let i=0;i<9;i++){g+=`<path d="M${-40+i*67} 390 L${150+i*20} 210" stroke="#34384e"/><path d="M0 ${220+i*i*2.7} H456" stroke="#34384e"/>`;}
+  const n=[[228,60],[320,110],[340,210],[272,290],[184,290],[116,210],[136,110],[228,150],[262,216],[194,216]];
+  const e=[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0],[0,7],[1,7],[6,7],[7,8],[7,9],[8,9],[1,8],[2,8],[3,8],[3,9],[4,9],[5,9],[6,9]];
+  return cub(svg(g+`<path d="M228 60 L320 110 L340 210 L272 290 L262 216 L228 150Z" fill="${O}" opacity=".9"/><path d="M228 150 L262 216 L194 216Z" fill="#f6a57f"/><path d="M320 110 L340 210 L262 216 L228 150Z" fill="#c96a45"/>`+
+  e.map(([a,b])=>`<path d="M${n[a][0]} ${n[a][1]} L${n[b][0]} ${n[b][1]}" stroke="#e7e9f5" stroke-width="1.6"/>`).join('')+n.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4.5" fill="#fff"/>`).join('')+
+  `<path d="M392 60 v-30 M392 60 h30 M392 60 l-20 17" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="392" cy="26" r="6" fill="${G}"/><circle cx="426" cy="60" r="6" fill="${R}"/><circle cx="370" cy="79" r="6" fill="${B}"/>
+  <circle cx="70" cy="70" r="16" fill="${Y}"/><path d="M70 96 v18 M46 84 l-14 10 M94 84 l14 10" stroke="${Y}" stroke-width="3" stroke-linecap="round"/>`,456,390)+
+  kutu(0,340,456,50,'#262939',0)+[0,1,2,3,4,5,6,7].map(i=>kutu(20+i*54,358,i==3?10:6,i==3?16:14,i==3?O:L,2,i==3?'top:356px':'')).join('')+kutu(20,364,416,2,L,1));},
+7:()=>{let h=kutu(22,20,412,150,'#0e0f15',14)+`<div class="t" style="left:22px;top:20px;width:412px;height:150px;border-radius:14px;background:linear-gradient(160deg,#243a6b,#7a4a8f 60%,#e9835c)"></div>`+
+  svg(`<circle cx="330" cy="76" r="26" fill="#ffe9a8"/><path d="M22 170 L130 96 L190 140 L260 84 L340 150 L434 110 V170Z" fill="#1a1c2b"/><circle cx="228" cy="95" r="26" fill="rgba(20,21,29,.6)"/><path d="M220 82 l22 13 l-22 13z" fill="#fff"/>`,456,190);
+  [0,1,2,3].map(i=>{h+=kutu(22+i*105,186,97,58,['#34507f','#7a4a8f','#b3613f','#2f6f6c'][i],8,i==1?'outline:3px solid #fff':'');});
+  const dal=(y,c,n)=>{let s='';for(let i=0;i<n;i++){const v=6+Math.abs(Math.sin(i*1.7+y)*Math.cos(i*.45))*26;s+=kutu(70+i*7,y+17-v/2,4,v,c,2);}return s;};
+  h+=kutu(22,262,36,34,'#262939',8)+kutu(22,304,36,34,'#262939',8)+kutu(22,346,36,24,'#262939',8)+kutu(66,262,368,34,'#262939',8)+dal(262,T,52)+kutu(66,304,368,34,'#262939',8)+dal(304,R,52)+
+  kutu(66,346,120,24,P,6)+kutu(192,346,90,24,B,6)+kutu(288,346,146,24,O,6)+kutu(246,254,3,122,'#fff',1)+kutu(240,250,15,10,'#fff',3);
+  return cub(h);},
+8:()=>{const bal=(x,y,w,h,k)=>`<ellipse cx="${x}" cy="${y}" rx="${w}" ry="${h}" fill="#fff"/><path d="M${x-8} ${y+h-4} l${k} 22 l${14} -22z" fill="#fff"/><rect x="${x-w*.55}" y="${y-7}" width="${w*1.1}" height="5" rx="2.5" fill="#9aa0bd"/><rect x="${x-w*.4}" y="${y+4}" width="${w*.8}" height="5" rx="2.5" fill="#c5c9dc"/>`;
+  const kar=(x,y,c,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-34 120 C-34 70 34 70 34 120Z" fill="${c}"/><circle cx="0" cy="38" r="30" fill="#f3c9a5"/><path d="M-30 34 C-30 -6 30 -6 30 34 C14 14 -14 14 -30 34Z" fill="#2a2338"/><circle cx="-10" cy="42" r="3.5" fill="#14151d"/><circle cx="10" cy="42" r="3.5" fill="#14151d"/><path d="M-8 54 q8 7 16 0" stroke="#14151d" stroke-width="2.5" stroke-linecap="round" fill="none"/></g>`;
+  return `<div class="t" style="inset:0;background:#f4efe6"></div>`+svg(
+  `<rect x="18" y="18" width="250" height="190" rx="6" fill="#2f6f8f" stroke="#14151d" stroke-width="5"/><rect x="282" y="18" width="156" height="190" rx="6" fill="${Y}" stroke="#14151d" stroke-width="5"/><rect x="18" y="222" width="150" height="188" rx="6" fill="${R}" stroke="#14151d" stroke-width="5"/><rect x="182" y="222" width="256" height="188" rx="6" fill="#3a2f66" stroke="#14151d" stroke-width="5"/>
+  <clipPath id="a"><rect x="18" y="18" width="250" height="190"/></clipPath><g clip-path="url(#a)"><circle cx="210" cy="64" r="26" fill="#ffe9a8"/><path d="M18 208 L90 130 L150 180 L200 140 L268 190 V208Z" fill="#1c4b63"/>${kar(96,100,O)}</g>${bal(196,62,54,26,-14)}
+  <clipPath id="b"><rect x="282" y="18" width="156" height="190"/></clipPath><g clip-path="url(#b)">${[0,1,2,3,4,5,6,7].map(i=>`<path d="M360 118 L${360+Math.cos(i*.785)*200} ${118+Math.sin(i*.785)*200}" stroke="#fff" stroke-width="10" opacity=".55"/>`).join('')}<path d="M360 60 l16 36 l40 4 l-30 26 l10 40 l-36 -22 l-36 22 l10 -40 l-30 -26 l40 -4z" fill="${O}" stroke="#14151d" stroke-width="5" stroke-linejoin="round"/></g>
+  <clipPath id="c"><rect x="18" y="222" width="150" height="188"/></clipPath><g clip-path="url(#c)">${kar(92,290,T,1.15)}</g>
+  <clipPath id="d"><rect x="182" y="222" width="256" height="188"/></clipPath><g clip-path="url(#d)">${[[220,250],[300,270],[400,244],[250,330],[420,320]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="#fff"/>`).join('')}${kar(250,310,P,.95)}${kar(380,318,G,.9)}</g>${bal(318,262,48,22,10)}`);},
+9:()=>{let h=`<div class="t" style="inset:0;background:linear-gradient(#241a45,#3a1f52 60%,#14151d)"></div>`+
+  svg(`<path d="M90 -10 L10 330 H200Z" fill="${R}" opacity=".16"/><path d="M366 -10 L260 330 H450Z" fill="${B}" opacity=".16"/><path d="M228 -10 L130 330 H326Z" fill="${Y}" opacity=".13"/>
+  <g transform="translate(228 70)"><path d="M-52 190 C-52 120 52 120 52 190Z" fill="${T}"/><circle cx="0" cy="74" r="44" fill="#f3c9a5"/><path d="M-46 74 C-56 0 56 0 46 74 C48 40 20 34 0 34 C-20 34 -48 40 -46 74Z" fill="${O}"/><path d="M-46 70 C-60 110 -50 140 -40 150 L-34 96Z M46 70 C60 110 50 140 40 150 L34 96Z" fill="${O}"/><path d="M-22 70 q7 -7 14 0 M8 70 q7 -7 14 0" stroke="#14151d" stroke-width="3" stroke-linecap="round" fill="none"/><ellipse cx="0" cy="96" rx="9" ry="11" fill="#7a2233"/><rect x="26" y="104" width="12" height="60" rx="6" fill="#3a3e55" transform="rotate(-24 32 134)"/><circle cx="20" cy="104" r="14" fill="#d9dbe6"/></g>
+  <path d="M60 110 v-44 l26 -8 v44" stroke="${Y}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="52" cy="112" r="10" fill="${Y}"/><circle cx="78" cy="104" r="10" fill="${Y}"/><path d="M388 150 v-40" stroke="${R}" stroke-width="5" stroke-linecap="round"/><circle cx="380" cy="152" r="10" fill="${R}"/>`);
+  for(let i=0;i<44;i++){const v=10+Math.abs(Math.sin(i*.9)*Math.sin(i*.27+1))*74;h+=kutu(26+i*9.2,318-v/2,5,v,i<26?O:L,3);}
+  h+=kutu(60,372,336,34,'rgba(20,21,29,.7)',17)+kutu(84,384,96,10,Y,5)+kutu(188,384,60,10,Y,5)+kutu(256,384,74,10,'#8f93a8',5)+kutu(338,384,36,10,'#8f93a8',5);return h;},
+10:()=>{let h=kutu(22,22,270,348,'#262939',16)+kutu(40,40,110,12,'#d9dbe6',6);
+  for(let r=0;r<5;r++)for(let c=0;c<6;c++){const i=r*6+c,d=i<17;h+=kutu(40+c*40,70+r*56,32,46,d?['#34507f','#7a4a8f','#b3613f','#2f6f6c'][i%4]:'#1d1f2c',7,d?'':'border:1.5px dashed #4a4f6a')+(d?kutu(58+c*40,74+r*56,10,10,G,5):'');}
+  h+=`<div class="t" style="left:308px;top:22px;width:126px;height:250px;border-radius:20px;background:#0e0f15;border:3px solid #4a4f6a"></div>`+`<div class="t" style="left:316px;top:34px;width:110px;height:170px;border-radius:12px;background:linear-gradient(160deg,#7a4a8f,#e9835c)"></div>`+
+  svg(`<circle cx="371" cy="119" r="22" fill="rgba(20,21,29,.55)"/><path d="M364 108 l18 11 l-18 11z" fill="#fff"/><path d="M332 228 c-8 -10 6 -18 10 -8 c4 -10 18 -2 10 8 l-10 10z" fill="${R}"/>`)+kutu(362,226,56,8,'#d9dbe6',4)+kutu(362,240,36,8,L,4)+
+  kutu(308,288,126,82,'#262939',16)+svg(`<circle cx="340" cy="329" r="18" stroke="${T}" stroke-width="4"/><path d="M340 318 v12 l8 6" stroke="${T}" stroke-width="4" stroke-linecap="round"/>`)+kutu(368,316,52,9,'#d9dbe6',5)+kutu(368,334,36,9,L,5);
+  return cub(h);},
+11:()=>{const n=[[228,195,O,44],[80,80,T,26],[376,80,P,26],[70,300,B,26],[386,300,G,26],[228,50,Y,20],[228,345,R,20]];
+  return svg(`<g stroke="#4a4f6a" stroke-width="2.5">${n.slice(1).map(([x,y])=>`<path d="M228 195 L${x} ${y}"/>`).join('')}<path d="M80 80 L228 50 L376 80 M70 300 L228 345 L386 300" stroke-dasharray="5 8"/></g>`+
+  n.slice(1).map(([x,y,c])=>`<circle cx="${(228+x)/2}" cy="${(195+y)/2}" r="5" fill="${c}"/>`).join('')+
+  n.map(([x,y,c,r],i)=>`<circle cx="${x}" cy="${y}" r="${r+9}" fill="${c}" opacity=".18"/><circle cx="${x}" cy="${y}" r="${r}" fill="${i?'#262939':c}" stroke="${c}" stroke-width="3"/>`+(i?`<rect x="${x-r*.45}" y="${y-r*.3}" width="${r*.9}" height="${r*.62}" rx="4" fill="${c}"/><circle cx="${x-r*.2}" cy="${y}" r="2.4" fill="#14151d"/><circle cx="${x+r*.2}" cy="${y}" r="2.4" fill="#14151d"/><path d="M${x} ${y-r*.3} v${-r*.3}" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`:`<path d="M${x} ${y-26} L${x+7} ${y-7} L${x+26} ${y} L${x+7} ${y+7} L${x} ${y+26} L${x-7} ${y+7} L${x-26} ${y} L${x-7} ${y-7}Z" fill="#fff"/>`)).join(''))+
+  kutu(150,392,156,18,'#262939',9)+kutu(160,397,60,8,O,4)+kutu(226,397,70,8,L,4);},
+12:()=>{const m=[[24,24,196,118],[236,24,196,118],[24,158,128,104],[164,158,128,104],[304,158,128,104]];
+  const c=['linear-gradient(135deg,#3a1f52,#ef6aa0)','linear-gradient(135deg,#12324a,#34c6c0)','linear-gradient(#2b3a78,#e9835c)','linear-gradient(135deg,#7a4a8f,#f6c453)','linear-gradient(135deg,#1d2a4d,#5aa9f5)'];
+  let h=m.map(([x,y,w,hh],i)=>`<div class="t" style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;border-radius:14px;background:${c[i]}"></div>`+kutu(x+12,y+hh-24,w*.45,8,'rgba(255,255,255,.9)',4)).join('');
+  h+=svg(`<circle cx="122" cy="76" r="22" fill="rgba(20,21,29,.5)"/><path d="M115 65 l18 11 l-18 11z" fill="#fff"/><path d="M334 50 l34 20 l0 40 l-34 20 l-34 -20 l0 -40z" stroke="#fff" stroke-width="3"/><path d="M334 90 l34 -20 M334 90 l-34 -20 M334 90 v40" stroke="#fff" stroke-width="3"/>
+  <rect x="74" y="196" width="28" height="28" rx="5" fill="#fff"/><rect x="48" y="232" width="80" height="10" fill="${G}"/><path d="M216 192 l14 -3 v32" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="210" cy="222" r="8" fill="#fff"/><circle cx="368" cy="204" r="16" stroke="#fff" stroke-width="3"/><circle cx="340" cy="226" r="9" fill="#fff"/><circle cx="396" cy="226" r="9" fill="#fff"/><path d="M368 204 L340 226 M368 204 L396 226" stroke="#fff" stroke-width="2.5"/>
+  <g transform="translate(228 334)"><path d="M-34 -46 h68 v22 c0 30 -18 44 -34 46 c-16 -2 -34 -16 -34 -46z" fill="${Y}"/><path d="M-34 -38 h-18 c0 26 8 34 22 36 M34 -38 h18 c0 26 -8 34 -22 36" stroke="${Y}" stroke-width="6"/><rect x="-7" y="20" width="14" height="18" fill="${Y}"/><rect x="-30" y="36" width="60" height="12" rx="4" fill="#c98f1e"/><path d="M0 -34 l5 11 l12 1 l-9 8 l3 12 l-11 -7 l-11 7 l3 -12 l-9 -8 l12 -1z" fill="#fff"/></g>
+  ${[[60,300,O],[110,350,T],[150,296,P],[306,300,G],[350,352,R],[400,304,B],[90,392,Y],[376,396,O]].map(([x,y,cc],i)=>`<rect x="${x}" y="${y}" width="12" height="7" rx="2" fill="${cc}" transform="rotate(${i*37} ${x} ${y})"/>`).join('')}`);return h;}
+};
+const BILGI=[null,
+['Tanışma ve Kurulum','Kurulum, iyi istem, izinler ve ilk yayın',7,T],['Animasyonlu Web','CSS, SVG, Canvas ve Lottie ile hareketli sayfalar',8,P],
+['Etkileşimli Uygulamalar','Quiz, sürükle-bırak, grafik ve canlı veri',8,B],['2D Oyun Yapımı','Karakter, çarpışma, seviyeler ve ses',8,O],
+['Three.js ile 3D Web','3D sahne, model, fizik ve ürün sitesi',6,B],['Blender','Betikle modelleme, ışık, animasyon ve render',6,O],
+['Flow ve ElevenLabs ile Film','Senaryo, görsel, seslendirme ve kurgu',7,R],['Hikâye ve Çizgi Roman','Karakter kartları, paneller ve sesli kitap',9,Y],
+['Müzik ve Klip','Söz, şarkı, dudak senkronu ve karaoke altyazı',8,R],['Instagram ve YouTube Otomasyonu','İçerik takvimi ve otomatik paylaşım',8,T],
+['Skill, MCP ve Ajanlar','Kendi skill’in, bağlayıcılar ve çok ajanlı iş',10,P],['Final Projeleri','Klip, 3D portföy, mobil oyun, Shorts kanalı, iş hattı',5,Y]];
+const n=+(new URLSearchParams(location.search).get('n')||1),b=BILGI[n];
+const k=document.getElementById('k');k.style.setProperty('--isik',b[3]+'33');
+k.innerHTML=`<div class="sol"><span class="hap">Bölüm ${n} · ${b[2]} konu</span><div class="cl">Claude</div><div class="bas"${b[0].length>20?' style="font-size:33px"':''}>${b[0]}</div><div class="alt">${b[1]}</div></div><div class="no">CLAUDE USTALIK SERİSİ · ${n}/12</div><div class="pan">${V[n]()}</div>`;
+</script></body></html>
