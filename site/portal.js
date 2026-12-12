@@ -73,7 +73,7 @@
       const ders = g.kurslar.reduce((t, k) => t + (k.ders || 0), 0);
       panel.innerHTML = `
         <div class="yol-bas">
-          <div><h3>${g.ad}</h3><p>${g.ozet}</p></div>
+          <div><h3>${g.ad}</h3>${(g.uzun || [g.ozet]).map((x) => `<p>${x}</p>`).join('')}</div>
           <dl><div><dt>Yaş</dt><dd>${g.yasYazi}</dd></div><div><dt>Kurs</dt><dd>${g.kurslar.length}</dd></div>${ders ? `<div><dt>Ders</dt><dd>${ders.toLocaleString('tr-TR')}</dd></div>` : ''}</dl>
         </div>
         <ol class="kurs-sira">${g.kurslar.map((k, n) => `

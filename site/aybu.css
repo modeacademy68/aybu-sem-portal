@@ -271,3 +271,4 @@ header.ust{transition:background .3s}
   .gk .one-rozet{top:6px;left:6px;font-size:.56rem;padding:4px 7px}
 }
 @media (min-width:981px) and (max-width:1180px){.amblem-yazi{white-space:nowrap;font-size:.92rem}.amblem-yazi small{display:none}}
+.yol-bas p+p{margin-top:10px}

@@ -58,7 +58,7 @@ const sayfa = (s) => `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="stil.css?v=${V}">
-<link rel="stylesheet" href="aybu.css?v=8">
+<link rel="stylesheet" href="aybu.css?v=9">
 </head>
 <body class="${s.sinif}" data-akademi="${s.anahtar}">
 
@@ -172,9 +172,9 @@ ${s.uc.map(([b, m], i) => `      <article${i === 2 ? ' class="belediye-koyu"' : 
 </footer>
 
 <script src="ayar.js?v=${V}"></script>
-<script src="egitim-veri.js?v=4"></script>
+<script src="egitim-veri.js?v=5"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="portal.js?v=4"></script>
+<script src="portal.js?v=5"></script>
 <script src="menu.js?v=4${V}"></script>
 </body>
 </html>
