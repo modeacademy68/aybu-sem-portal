@@ -160,7 +160,7 @@
     if (ctx.lcd) { inc.push('#include <LiquidCrystal_I2C.h>'); glob.push('LiquidCrystal_I2C lcd(0x27, 16, 2);'); init.push('  lcd.init();', '  lcd.backlight();'); }
     if (ctx.dht.size) { inc.push('#include <DHT.h>'); ctx.dht.forEach((p) => { glob.push(`DHT dht${p}(${p}, DHT11);`); init.push(`  dht${p}.begin();`); }); }
     ctx.out.forEach((p) => init.push(`  pinMode(${p}, OUTPUT);`));
-    return `// ${title} — bloklardan üretildi (ModeRABOT)
+    return `// ${title} — bloklardan üretildi (AYBÜ Robot Atölyesi)
 ${inc.join('\n')}${inc.length ? '\n' : ''}${glob.join('\n')}${glob.length ? '\n\n' : '\n'}void setup() {
   Serial.begin(9600);
 ${init.join('\n')}${init.length ? '\n' : ''}${setupBody}}

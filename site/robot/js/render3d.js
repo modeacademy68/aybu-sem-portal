@@ -51,13 +51,13 @@
       const gr = g.createLinearGradient(0, 0, w, 0);
       gr.addColorStop(0, '#0f172a'); gr.addColorStop(0.5, '#1e3a8a'); gr.addColorStop(1, '#0f172a');
       g.fillStyle = gr; g.fillRect(0, 0, w, h);
-      g.font = 'bold 72px Space Grotesk, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.font = 'bold 62px Space Grotesk, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
       g.fillStyle = '#22d3ee'; g.shadowColor = '#22d3ee'; g.shadowBlur = 18;
-      g.fillText('MODERABOT', w / 2, h / 2 + 4);
+      g.fillText('AYBÜ ROBOT ATÖLYESİ', w / 2, h / 2 + 4);
     });
     TEX.screen = canvasTex(256, 160, (g, w, h) => {
       g.fillStyle = '#020617'; g.fillRect(0, 0, w, h);
-      g.fillStyle = '#0ea5e9'; g.font = 'bold 22px Space Grotesk, sans-serif'; g.fillText('ModeRABOT', 14, 34);
+      g.fillStyle = '#0ea5e9'; g.font = 'bold 19px Space Grotesk, sans-serif'; g.fillText('AYBÜ Robot Atölyesi', 14, 34);
       g.font = '13px JetBrains Mono, monospace';
       ['void loop() {', '  if (cizgiOrta())', '    motorlar(180,180);', '}'].forEach((l, i) => { g.fillStyle = ['#c084fc', '#facc15', '#4ade80', '#c084fc'][i]; g.fillText(l, 14, 66 + i * 20); });
     });

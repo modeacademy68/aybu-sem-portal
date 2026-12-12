@@ -54,7 +54,7 @@
     return `
     <article class="rp">
       <header class="rp-head">
-        <div><div class="rp-kicker">ModeRABOT · Arduino Sistem Raporu</div><h1>${esc(d.title)}</h1>
+        <div><div class="rp-kicker">AYBÜ Robot Atölyesi · Arduino Sistem Raporu</div><h1>${esc(d.title)}</h1>
         <div class="rp-meta">${esc(d.team)} · ${now.toLocaleDateString('tr-TR')} ${now.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })}${bc ? ' · Kart: ' + esc(bc.name) : ''}</div></div>
         <div class="rp-score ${p.errs ? 'bad' : p.warns ? 'mid' : 'good'}"><b>${p.score}</b><span>Devre sağlığı</span></div>
       </header>
@@ -125,7 +125,7 @@
       const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>${esc(d.title)} — Rapor</title><style>${css}</style></head><body class="report-file">${document.getElementById('reportBody').innerHTML}</body></html>`;
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
-      a.download = `ModeRABOT-Rapor-${d.title.replace(/[^\wğüşöçıİĞÜŞÖÇ]+/g, '-')}.html`;
+      a.download = `AYBU-Robot-Atolyesi-Rapor-${d.title.replace(/[^\wğüşöçıİĞÜŞÖÇ]+/g, '-')}.html`;
       a.click();
       setTimeout(() => URL.revokeObjectURL(a.href), 2000);
     };
