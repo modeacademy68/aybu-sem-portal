@@ -343,7 +343,7 @@
     if (el.dataset.mode === 'video') return; // her renderHome'da videoyu baştan başlatma
     el.dataset.mode = 'video'; el.dataset.ready = '';
     el.innerHTML = `<div class="hv">
-      <video id="hvVideo" src="assets/video/moderabot-tanitim.mp4?v=1" poster="assets/video/moderabot-tanitim.jpg?v=1" autoplay muted loop playsinline preload="metadata" aria-label="AYBÜ Robot Atölyesi tanıtım videosu: araba kur, bloklarla kodla, antrenman pistinde dene, yarışmaya gönder"></video>
+      <video id="hvVideo" src="assets/video/aybu-robot-tanitim.mp4?v=1" poster="assets/video/aybu-robot-tanitim.jpg?v=1" autoplay muted loop playsinline preload="metadata" aria-label="AYBÜ Robot Atölyesi tanıtım videosu: araba kur, bloklarla kodla, antrenman pistinde dene, yarışmaya gönder"></video>
       <button type="button" class="hv-sound" id="hvSound" aria-pressed="false">Sesi aç</button>
     </div>`;
     const v = el.querySelector('#hvVideo'), b = el.querySelector('#hvSound');

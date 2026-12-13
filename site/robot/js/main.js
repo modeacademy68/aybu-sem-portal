@@ -213,7 +213,7 @@ void loop() {
       // giriş yapmamış ziyaretçi: tanıtım videosu · giriş yapan öğrenci: gerçek yarışma sonuçları
       if (u) RR.renderHomeResults && RR.renderHomeResults($('homeTV'));
       else RR.renderHomeVideo && RR.renderHomeVideo($('homeTV'));
-      $('homeHello').innerHTML = u ? `Merhaba, ${u.name.replace(/</g, '&lt;')}!` : 'Merhaba, mucit!';
+      $('homeHello').innerHTML = u ? `Merhaba, ${u.name.replace(/</g, '&lt;')}!` : 'Çevrim içi atölye';
       $('homeRecent').innerHTML = recent.length
         ? `<div class="home-row-head"><h2>Kaldığın yerden devam et</h2><a href="#/projeler" class="mini-btn">Tüm projelerim</a></div><div class="proj-grid">${recent.map(RR.projectCard).join('')}</div>`
         : '';

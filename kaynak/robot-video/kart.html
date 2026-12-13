@@ -1,0 +1,29 @@
+<!doctype html><html lang="tr"><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html,body{width:1280px;height:720px;overflow:hidden;background:#06283a;color:#fff;font-family:Figtree,sans-serif}
+body::before{content:"";position:absolute;right:-180px;top:-420px;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(closest-side,rgba(34,184,201,.26),rgba(34,184,201,0) 70%)}
+.kemer{position:absolute;right:110px;top:120px;width:360px;height:480px;opacity:.55}
+.kemer i{position:absolute;inset:0;border:2px solid rgba(34,184,201,.55);border-bottom:0;border-radius:999px 999px 0 0}
+.kemer i:nth-child(2){inset:13% 13% 0}.kemer i:nth-child(3){inset:26% 26% 0;border-color:rgba(34,184,201,.95)}
+.kemer img{position:absolute;left:50%;bottom:70px;width:150px;transform:translateX(-50%)}
+.ust{position:absolute;left:96px;top:70px;display:flex;align-items:center;gap:14px;font:600 20px Figtree}
+.ust img{width:54px;height:54px;border-radius:50%;background:#fff;padding:2px}
+.ust small{display:block;font:500 15px Figtree;color:#c4dfe4}
+.orta{position:absolute;left:96px;top:215px;max-width:760px}
+.et{font:700 17px Figtree;letter-spacing:.14em;text-transform:uppercase;color:#22b8c9;margin-bottom:18px}
+h1{font:800 92px/1 "Bricolage Grotesque";letter-spacing:-.03em}
+h1 span{display:block;opacity:0;transform:translateY(26px);animation:g .55s cubic-bezier(.2,.8,.2,1) forwards}
+h1 span:nth-child(2){animation-delay:.45s}h1 span:nth-child(3){animation-delay:.9s;color:#22b8c9}
+p{margin-top:26px;font:500 25px/1.4 Figtree;color:#c4dfe4;opacity:0;animation:g .6s 1.4s forwards}
+.son h1{font-size:78px}.son .dugme{display:inline-block;margin-top:34px;background:#22b8c9;color:#06283a;font:700 24px Figtree;padding:16px 30px;border-radius:12px;opacity:0;animation:g .6s 1s forwards}
+@keyframes g{to{opacity:1;transform:none}}
+</style>
+<div class="kemer"><i></i><i></i><i></i><img src="robot-logo.png" alt=""></div>
+<div class="ust"><img src="aybu-logo.png" alt=""><div>Sürekli Eğitim Merkezi<small>Ankara Yıldırım Beyazıt Üniversitesi</small></div></div>
+<div class="orta" id="o"></div>
+<script>
+const n=new URLSearchParams(location.search).get('n');
+o.innerHTML=n==='2'?'<div class="son"><div class="et">AYBÜ Robot Atölyesi</div><h1><span>Tarayıcıda aç,</span><span style="color:#22b8c9">hemen başla.</span></h1><span class="dugme">Kurulum gerekmez</span></div>'
+:'<div class="et">Çevrim içi atölye</div><h1><span>Robot yap.</span><span>Kodla.</span><span>Pistte dene.</span></h1><p>Tarayıcıda Arduino ile robot araba kur, kablola ve programla.</p>';
+</script>
