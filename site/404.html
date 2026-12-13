@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfa bulunamadı · AYBÜ Sürekli Eğitim Merkezi</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06283a">
+<script>
+/* Bu sayfa her adreste gösterilebilir; bağlantılar sitenin köküne göre çözülsün. */
+(function () {
+  var p = location.pathname.split('/'), kok = '/';
+  if (/\.github\.io$/.test(location.hostname) && p[1]) kok = '/' + p[1] + '/';
+  document.write('<base href="' + kok + '">');
+})();
+</script>
+<link rel="icon" href="img/aybu-logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#06283a;color:#fff;font:400 1.05rem/1.6 Figtree,system-ui,sans-serif;
+  background-image:radial-gradient(900px 500px at 85% 0%,rgba(34,184,201,.22),transparent 70%)}
+a{color:inherit}
+a:focus-visible{outline:3px solid #22b8c9;outline-offset:3px;border-radius:8px}
+.serit{background:#22b8c9;color:#06283a;text-align:center;font-weight:600;font-size:.9rem;padding:8px 16px}
+header{padding:22px clamp(20px,5vw,60px)}
+.amblem{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.amblem img{width:46px;height:46px;border-radius:50%;background:#fff;padding:3px}
+.amblem b{display:block;font:800 1.05rem/1.1 "Bricolage Grotesque",sans-serif}
+.amblem small{color:#c4dfe4;font-size:.82rem}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px clamp(20px,5vw,60px) 70px;max-width:980px}
+.no{font:800 clamp(5rem,18vw,11rem)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;color:#22b8c9}
+h1{font:800 clamp(1.9rem,4.6vw,3.2rem)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:18px 0 12px}
+p{color:#c4dfe4;max-width:56ch}
+.dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.dugme{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:12px;background:#22b8c9;color:#06283a;font-weight:700;text-decoration:none}
+.dugme.cizgi{background:none;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:38px;padding-top:22px;border-top:1px solid rgba(196,223,228,.2)}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:#c4dfe4;text-underline-offset:4px}
+nav a:hover{color:#fff}
+</style>
+</head>
+<body>
+<div class="serit">AYBÜ Sürekli Eğitim Merkezine sunulmak üzere hazırlanmış öneri taslağıdır.</div>
+<header>
+  <a class="amblem" href="index.html"><img src="img/aybu-logo.png" alt="Ankara Yıldırım Beyazıt Üniversitesi logosu" width="99" height="99"><span><b>Sürekli Eğitim Merkezi</b><small>Ankara Yıldırım Beyazıt Üniversitesi</small></span></a>
+</header>
+<main>
+  <div class="no" aria-hidden="true">404</div>
+  <h1>Aradığınız sayfa bulunamadı.</h1>
+  <p>Adres yanlış yazılmış ya da sayfa taşınmış olabilir. Aşağıdaki bağlantılardan devam edebilirsiniz.</p>
+  <div class="dugmeler">
+    <a class="dugme" href="index.html">Ana sayfaya dön</a>
+    <a class="dugme cizgi" href="egitimler.html">Tüm kurslar</a>
+  </div>
+  <nav aria-label="Sayfalar">
+    <a href="cocuk-universitesi.html">Çocuk Üniversitesi</a>
+    <a href="bilisim-akademisi.html">Bilişim Akademisi</a>
+    <a href="robot/">Robot Atölyesi</a>
+    <a href="basvuru.html">Başvuru</a>
+  </nav>
+</main>
+</body>
+</html>

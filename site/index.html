@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Çocuk Üniversitesi ve Bilişim Akademisi · AYBÜ Sürekli Eğitim Merkezi · Öneri taslağı</title>
 <meta name="description" content="Ankara Yıldırım Beyazıt Üniversitesi Sürekli Eğitim Merkezi için Çocuk Üniversitesi ve Bilişim Akademisi portalı önerisi: sıralı kurs grupları ve üniversite onaylı sertifika.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="AYBÜ Sürekli Eğitim Merkezi">
+<meta property="og:title" content="Çocuk Üniversitesi ve Bilişim Akademisi · AYBÜ Sürekli Eğitim Merkezi">
+<meta property="og:description" content="Ankara Yıldırım Beyazıt Üniversitesi Sürekli Eğitim Merkezi için Çocuk Üniversitesi ve Bilişim Akademisi portalı önerisi: sıralı kurs grupları ve üniversite onaylı sertifika.">
+<meta property="og:url" content="https://modeacademy68.github.io/aybu-sem-portal/">
+<meta property="og:image" content="https://modeacademy68.github.io/aybu-sem-portal/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#06283a">
 <meta name="robots" content="noindex">
 <link rel="icon" href="img/aybu-logo.png" type="image/png">
@@ -12,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="stil.css?v=1">
-<link rel="stylesheet" href="aybu.css?v=10">
+<link rel="stylesheet" href="aybu.css?v=11">
 </head>
 <body>
 
@@ -52,7 +62,7 @@
       </div>
       <ul class="sayilar">
         <li><b data-say="tum.grup">16</b><span>kurs grubu</span></li>
-        <li><b data-say="tum.kurs">45</b><span>kurs</span></li>
+        <li><b data-say="tum.kurs">45</b><span>farklı kurs</span></li>
         <li><b>2</b><span>akademi, tek hesap</span></li>
       </ul>
     </div>
@@ -107,8 +117,9 @@
         <span class="one-alt"><i>10 yaş ve üzeri</i><i>3 kurs</i><span class="kapi-git">Kursları gör</span></span>
       </span>
     </a>
+    <div class="one-sar">
     <a class="one-cikan one-robot" href="robot/">
-      <span class="one-gorsel"><video src="robot/assets/video/aybu-robot-tanitim.mp4?v=1" poster="img/aybu/robot-atolyesi-pist.webp" autoplay muted loop playsinline preload="metadata" aria-label="Robot Atölyesi tanıtım videosu"></video></span>
+      <span class="one-gorsel"><video src="robot/assets/video/aybu-robot-tanitim.mp4?v=1" poster="img/aybu/robot-atolyesi-pist.webp" id="robotVideo" autoplay muted loop playsinline preload="metadata" aria-label="Robot Atölyesi tanıtım videosu"></video></span>
       <span class="one-yazi">
         <span class="one-rozet">Çevrim içi atölye</span>
         <h2>Robot Atölyesi</h2>
@@ -116,6 +127,8 @@
         <span class="one-alt"><i>Arduino</i><i>Blok ve kod</i><i>3B pist</i><span class="kapi-git">Atölyeyi aç</span></span>
       </span>
     </a>
+    <button type="button" class="video-dur" id="videoDur" aria-pressed="false"><i aria-hidden="true"></i><span>Videoyu durdur</span></button>
+    </div>
     <div class="bolum-ust">
       <div>
         <p class="ust-etiket koyu">Kurs grupları</p>
@@ -263,7 +276,17 @@
 
 <script src="ayar.js?v=2"></script>
 <script src="egitim-veri.js?v=11"></script>
-<script src="portal.js?v=6"></script>
+<script src="portal.js?v=7"></script>
+<script>
+(() => {
+  const v = document.getElementById('robotVideo'), d = document.getElementById('videoDur');
+  if (!v || !d) return;
+  const yaz = () => { const durdu = v.paused; d.setAttribute('aria-pressed', durdu); d.querySelector('span').textContent = durdu ? 'Videoyu oynat' : 'Videoyu durdur'; };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+  d.addEventListener('click', () => { if (v.paused) v.play(); else v.pause(); });
+  v.addEventListener('play', yaz); v.addEventListener('pause', yaz); yaz();
+})();
+</script>
 <script src="menu.js?v=4"></script>
 </body>
 </html>

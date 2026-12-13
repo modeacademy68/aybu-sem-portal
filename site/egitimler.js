@@ -185,7 +185,7 @@
       <ul class="kc-rotalar">${(kgYer[id] || []).map((y) => `<li><button type="button" data-kg="${y.gi}"><i style="background:var(--turuncu)"></i><span><b>${y.g.ad}</b><small>${y.g.k.length} kursun ${y.n + 1}. sırası${y.n ? ' · önce: ' + K[y.g.k[y.n - 1]].ad : ' · ilk kurs'}</small></span></button></li>`).join('')}</ul>
       <h3 class="kc-alt">Yer aldığı meslek rotaları <span>${yerler.length}</span></h3>
       <ul class="kc-rotalar">${yerler.map((y) => `<li><button type="button" data-rota="${y.gi}-${y.di}-${y.ri}"><i style="background:${y.g.renk}"></i><span><b>${y.r.ad}</b><small>${y.g.kisa} › ${y.d.ad} · ${y.r.kur}. kur · ${y.n + 1}. sırada</small></span></button></li>`).join('')}</ul>
-      <a class="dugme kc-basvur" href="basvuru.html?kurs=${id}">Bu kursa başvur</a>`;
+      <div class="kc-eylem"><a class="dugme kc-basvur" href="basvuru.html?kurs=${id}">Bu kursa başvur</a><button type="button" class="paylas-dugme" data-paylas data-baslik="${esc(k.ad)}" data-url="egitimler.html#kurs=${id}" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>Paylaş</span></button></div>`;
     cekmece.classList.add('acik');
     cekmece.setAttribute('aria-hidden', 'false');
     document.body.classList.add('kilit');

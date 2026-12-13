@@ -44,6 +44,18 @@ const SAYFALAR = [
   },
 ];
 
+const KOK = 'https://modeacademy68.github.io/aybu-sem-portal/';
+const og = (s) => `<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="AYBÜ Sürekli Eğitim Merkezi">
+<meta property="og:title" content="${s.ad} · AYBÜ Sürekli Eğitim Merkezi">
+<meta property="og:description" content="AYBÜ Sürekli Eğitim Merkezi ${s.ad}: sıralı kurs grupları ve üniversite onaylı sertifika.">
+<meta property="og:url" content="${KOK}${s.dosya}">
+<meta property="og:image" content="${KOK}img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+`;
 const sayfa = (s) => `<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -51,14 +63,14 @@ const sayfa = (s) => `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${s.ad} · AYBÜ Sürekli Eğitim Merkezi · Öneri taslağı</title>
 <meta name="description" content="AYBÜ Sürekli Eğitim Merkezi ${s.ad}: sıralı kurs grupları ve üniversite onaylı sertifika.">
-<meta name="theme-color" content="#06283a">
+${og(s)}<meta name="theme-color" content="#06283a">
 <meta name="robots" content="noindex">
 <link rel="icon" href="img/aybu-logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="stil.css?v=${V}">
-<link rel="stylesheet" href="aybu.css?v=10">
+<link rel="stylesheet" href="aybu.css?v=11">
 </head>
 <body class="${s.sinif}" data-akademi="${s.anahtar}">
 
@@ -174,7 +186,8 @@ ${s.uc.map(([b, m], i) => `      <article${i === 2 ? ' class="belediye-koyu"' : 
 <script src="ayar.js?v=${V}"></script>
 <script src="egitim-veri.js?v=11"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="portal.js?v=6"></script>
+<script src="portal.js?v=7"></script>
+<script src="paylas.js?v=1"></script>
 <script src="menu.js?v=4${V}"></script>
 </body>
 </html>

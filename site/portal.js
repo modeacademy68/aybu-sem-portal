@@ -59,6 +59,14 @@
         <span class="gk-adim" aria-hidden="true">${g.kurslar.map((k) => `<i class="s-${k.sv}"></i>`).join('')}</span>
         <span class="gk-alt"><i>${g.yasYazi}</i><i>${g.kurslar[0].sv === g.kurslar[g.kurslar.length - 1].sv ? SEVIYE[g.kurslar[0].sv] : SEVIYE[g.kurslar[0].sv] + ' → ' + SEVIYE[g.kurslar[g.kurslar.length - 1].sv]}</i></span>
       </a>`).join('');
+    const n = kap.children.length;
+    if (n > 4) {
+      kap.classList.add('kisa');
+      const t = document.createElement('button');
+      t.type = 'button'; t.className = 'gk-tumu'; t.textContent = 'Tüm grupları göster (' + n + ')';
+      t.addEventListener('click', () => { kap.classList.remove('kisa'); t.remove(); });
+      kap.after(t);
+    }
   });
 
   /* Akademi sayfası: sekmeler + sıralı kurs yolu */
@@ -85,9 +93,10 @@
               <b>${k.ad}</b>
               <small class="adim-ders">${k.ders ? k.ders + ' ders' : ''}</small>
             </a>
+            <button type="button" class="paylas-dugme kucuk" data-paylas data-baslik="${k.ad}" data-url="egitimler.html#kurs=${k.id}" aria-haspopup="menu" aria-expanded="false" aria-label="${k.ad} kursunu paylaş"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>Paylaş</span></button>
           </li>`).join('')}
         </ol>
-        <p class="yol-alt"><span>Kurslar sırayla alınır: her kurs bir sonrakinin temelidir.</span> <a class="bag" href="basvuru.html?akademi=${anahtar}&grup=${g.id}">Bu gruba başvur</a></p>`;
+        <p class="yol-alt"><span>Kurslar sırayla alınır: her kurs bir sonrakinin temelidir.</span> <span class="yol-eylem"><button type="button" class="paylas-dugme acik" data-paylas data-baslik="${g.ad}" data-url="${P.akademiler[anahtar].sayfa}#grup=${g.id}" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>Grubu paylaş</span></button><a class="bag" href="basvuru.html?akademi=${anahtar}&grup=${g.id}">Bu gruba başvur</a></span></p>`;
       if (hareket && window.gsap && !azHareket) gsap.from(panel.querySelectorAll('.adim'), { opacity: 0, x: -24, duration: 0.4, stagger: 0.05, ease: 'power2.out' });
     };
     sekme.addEventListener('click', (e) => {
