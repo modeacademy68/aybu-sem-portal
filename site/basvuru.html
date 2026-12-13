@@ -52,6 +52,9 @@
 .bv-onay{display:flex!important;flex-direction:row!important;gap:10px;align-items:flex-start;font-weight:500!important;font-size:.92rem}
 .bv-onay input{width:20px!important;height:20px;flex:none;margin-top:2px;accent-color:#22b8c9}
 @media (max-width:820px){.bv{grid-template-columns:minmax(0,1fr)}.bv-iki{grid-template-columns:1fr}}
+.bv-mode{display:inline-flex;align-items:center;gap:16px;margin-top:34px;padding:14px 22px;min-height:64px;border:1px solid rgba(196,223,228,.28);border-radius:16px;background:rgba(255,255,255,.05);text-decoration:none;color:var(--bulut);font-size:.9rem;font-weight:600;letter-spacing:.04em;transition:background .2s,border-color .2s}
+.bv-mode:hover{background:rgba(255,255,255,.1);border-color:rgba(196,223,228,.5)}
+.bv-mode img{height:34px;width:auto;display:block;filter:brightness(0) invert(1)}
 </style>
 </head>
 <body class="alt-sayfa">
@@ -86,6 +89,7 @@
         <li><i>2</i><div><b>Yerleş</b><span>Seviyene uygun kurstan başlarsın.</span></div></li>
         <li><i>3</i><div><b>İlerle</b><span>Gruptaki kurslar sırayla açılır; her kursun sonunda sertifika.</span></div></li>
       </ol>
+      <a class="bv-mode" href="https://modeacademy.tr" target="_blank" rel="noopener"><span>Eğitim içerikleri</span><img src="img/mode-academy-logo.webp" alt="Mode Academy" width="150" height="40"></a>
     </div>
     <form class="bv-form" id="bvForm" novalidate>
       <fieldset class="bv-sec">
